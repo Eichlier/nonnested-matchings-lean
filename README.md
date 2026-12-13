@@ -2,13 +2,15 @@
 
 **Sole author**  Qingkang Geng
 
+[English PDF](paper/main.pdf) · [中文阅读版 PDF](paper/zh/main.pdf) · [中文源码与编译说明](paper/zh/README.md)
+
 [Zenodo (all versions)](https://doi.org/10.5281/zenodo.25146201) | [AI use and verification](AI_DISCLOSURE.md) · [Citation metadata](CITATION.cff)
 
 For every $n\ge6$, an ordered graph avoiding an ordinary non-nested three-matching has at most $2n$ edges, and the same maximum holds for the strong version. Both maxima are attained. Jandhyala proved this result. The paper in this repository gives an alternative proof. In the only case left open by the short- and long-edge estimates, two exterior edges certify a consecutive pair whose merger loses at most two edges. A second induction proves the required three-crossing bound inside the Lean project. The formal comparison is with Jandhyala's specific v2 release. [Paper](paper/main.pdf) · [Jandhyala v2](https://doi.org/10.5281/zenodo.24547648)
 
 | Directory | Contents |
 |---|---|
-| [paper](paper/main.tex) | English manuscript, nine sections, bibliography, PDF and a local build script. |
+| [paper](paper/main.tex) | English manuscript and build script, plus an illustrated [Chinese reading edition](paper/zh/README.md) added after the Zenodo v1 archive. |
 | [lean](lean/README.md) | Audited Lean sources and checks, manifests and a selection of prior evidence. |
 | [verification](verification/README.md) | Independent certificate for Lemma 4.1, historical audit outputs and bounded computational checks. |
 | [references](references/REFERENCES.bib) | Five bibliographic records and [version-specific attribution notes](references/CITATION_NOTES.md). |
@@ -47,7 +49,7 @@ The public declaration `Problem16.maxima_of_capoyleasPach` is available through 
 
 To cite the software and accompanying paper archived on 13 December 2026, use Qingkang Geng and DOI [10.5281/zenodo.25146202](https://doi.org/10.5281/zenodo.25146202). The archive corresponds to [commit b8fad88](https://github.com/Eichlier/nonnested-matchings-lean/tree/b8fad88866ed1a1d9e82f6660972177e5a80a6b6). [Citation metadata](CITATION.cff)
 
-The paper and all Lean sources match the signed manuscript package. The GitHub edition omits machine-specific paths and command lines from logs. The earlier audit ZIP contains the 18 files used for verification, copied verbatim from the original archive. Its digest and the distribution manifest reflect this selection. Historical provenance logs describe the full local archive. [Reproduction and provenance](lean/REPRODUCIBILITY.md)
+The English paper and all Lean sources match the signed manuscript package. The GitHub edition omits machine-specific paths and command lines from logs. The earlier audit ZIP contains the 18 files used for verification, copied verbatim from the original archive. Its digest and the distribution manifest reflect this selection. Historical provenance logs describe the full local archive. [Reproduction and provenance](lean/REPRODUCIBILITY.md)
 
 ## Licenses
 
