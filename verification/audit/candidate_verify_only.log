@@ -1,0 +1,5 @@
+Stage 9 candidate integrity check
+cwd=LEAN_RELEASE
+command=python -B reproduce.py --verify-only
+Verified 41 distribution files and 12 audited project files.
+exit=0

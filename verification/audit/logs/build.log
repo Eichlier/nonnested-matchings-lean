@@ -1,0 +1,14 @@
+start=2026-12-03T22:42:59.423550+08:00
+cwd=<local path or invocation omitted>
+argv=<local path or invocation omitted>
+✔ [2/11] Built Problem16.Definitions
+✔ [3/11] Built Problem16.ForbiddenPatterns
+✔ [4/11] Built Problem16.BasicLemmas
+✔ [5/11] Built Problem16.GlobalCounting
+✔ [6/11] Built Problem16.CapoyleasPach
+✔ [7/11] Built Problem16.LowerBound
+✔ [8/11] Built Problem16.LongEdgeBound
+✔ [9/11] Built Problem16.MainTheorem
+✔ [10/11] Built Problem16
+Build completed successfully.
+exit=0

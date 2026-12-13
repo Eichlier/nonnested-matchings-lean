@@ -1,0 +1,21 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this work under the name Qingkang Geng. Include the specific release identifier when available.",
+  "title": "A Vertex-Merging Proof of the Non-Nested Three-Matching Bound in Lean 4",
+  "type": "software",
+  "authors": [
+    {
+      "family-names": "Geng",
+      "given-names": "Qingkang"
+    }
+  ],
+  "keywords": [
+    "ordered graphs",
+    "forbidden matchings",
+    "extremal graph theory",
+    "formalized mathematics",
+    "Lean 4"
+  ],
+  "abstract": "Jandhyala proved that for every n ≥ 6 the maximum number of edges in an ordered graph avoiding a non-nested three-matching is 2n, for both the ordinary and the strong form of the matching. We formalize an alternative proof in Lean 4. The short-edge estimate of Barát, Freschi and Tóth leaves a single edge of slack when eight short edges are present. In this case Jandhyala's short-edge analysis gives two runs of unit edges. One exterior edge from each run certifies that a particular pair of consecutive vertices has no internal edge and has at most two common neighbors. Merging the pair preserves avoidance and closes the bound by induction on the number of vertices. For the other branch we formalize the three-crossing case of the Capoyleas–Pach upper bound by splitting at a chord and counting edges in the two smaller graphs. The public Lean theorem takes only the hypothesis 6 ≤ n and supplies an extremal witness and a universal upper bound for each class.",
+  "repository-code": "https://github.com/Eichlier/nonnested-matchings-lean"
+}

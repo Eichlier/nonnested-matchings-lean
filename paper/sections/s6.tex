@@ -1,0 +1,23 @@
+\section{Proof of the main theorem}\label{sec:6}
+
+\textbf{Induction for the upper bounds.} Fix either avoidance class. Every graph in it avoids the strong patterns by Lemma~\ref{stmt:2.1}, and the quotient in Corollary~\ref{stmt:4.3} remains in the chosen class. We prove $e(G)\le2n$ starting at $n=5$. Every simple graph on five ordered vertices has at most $\binom52=10=2n$ edges.
+
+For $n\ge6$, assume the bound for every graph of the chosen class on $n-1$ vertices, and take $G$ of order $n$ in the class. If $S\le7$, then $G$ avoids $M_5$, so Corollary~\ref{stmt:5.3} gives
+\[
+e(G)=S+L\le7+(2n-7)=2n.
+\]
+If $S>7$, Lemma~\ref{stmt:3.1} gives $S=8$. Corollary~\ref{stmt:4.3} supplies a quotient $H$ of order $n-1$ in the same class. Applying the induction hypothesis directly to $H$ gives
+\[
+e(G)\le e(H)+2\le2(n-1)+2=2n.
+\]
+This includes $n=6$, since the quotient then has five vertices. The two branches exhaust all possibilities. Applying the argument to each avoidance class gives both upper bounds.
+
+\textbf{Attainment.} Take $K_5$ on $1,\ldots,5$ and join each later vertex just to 1 and 2 among earlier vertices, as in \cite[\S{}2.2, operation 1 and Figure 4, pp. 8--9]{BFT}. There are $10+2(n-5)=2n$ edges. In any weak non-nested three-matching, the edge with the largest right endpoint also has the largest left endpoint. Six distinct endpoints force that right endpoint to be at least 6, and three distinct left endpoints force its left endpoint to be at least 3. The construction has no such edge. The same graph therefore belongs to both avoidance classes, giving
+\[
+2n\le W_3(n)\le T_3(n)\le2n.
+\]
+This proves Theorem~\ref{stmt:1.1}. \hfill\(\square\)
+
+\textbf{Consequence for eight short edges.} For either class, $S=8$ now gives $L=e(G)-8\le2n-8$. This stronger estimate in the equality case follows after completion of the induction.
+
+\textbf{Independent six-vertex check.} The three edge sets $M_2,M_3,M_5$ on the six ordered vertices are pairwise edge-disjoint. A graph avoiding the strong patterns omits at least one edge from each set, so it has at most $\binom62-3=12$ edges. This also bounds the smaller weak-avoidance class.

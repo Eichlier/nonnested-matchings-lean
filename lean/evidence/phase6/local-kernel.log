@@ -1,0 +1,6 @@
+modules=9 declarations=843 theorems=598 unsafe=97 partial=1
+module_names=Problem16 Problem16.BasicLemmas Problem16.CapoyleasPach Problem16.Definitions Problem16.ForbiddenPatterns Problem16.GlobalCounting Problem16.LongEdgeBound Problem16.LowerBound Problem16.MainTheorem
+closure root=Problem16.maxima_of_capoyleasPach declarations=2331 unsafe=0 partial=0
+closure_axioms=[propext Classical.choice Quot.sound]
+kernel_replay_base=Init+Std trustLevel=0 project_names_preinstalled=0 checked_project_declarations=745
+replayed_final_theorem=Problem16.maxima_of_capoyleasPach

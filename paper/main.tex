@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,alltt}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{tt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\title{A Vertex-Merging Proof of the Non-Nested\\Three-Matching Bound in Lean 4}
+\author{Qingkang Geng}
+\date{English submission candidate \textperiodcentered{} 9 December 2026}
+\hypersetup{pdfauthor={Qingkang Geng},pdftitle={A Vertex-Merging Proof of the Non-Nested Three-Matching Bound in Lean 4}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Jandhyala proved that for every $n\ge6$ the maximum number of edges in an ordered graph avoiding a non-nested three-matching is $2n$, for both the ordinary and the strong form of the matching. We formalize an alternative proof in Lean 4. The short-edge estimate of Barát, Freschi and Tóth leaves a single edge of slack when eight short edges are present. In this case Jandhyala's short-edge analysis gives two runs of unit edges. One exterior edge from each run certifies that a particular pair of consecutive vertices has no internal edge and has at most two common neighbors. Merging the pair preserves avoidance and closes the bound by induction on the number of vertices. For the other branch we formalize the three-crossing case of the Capoyleas--Pach upper bound by splitting at a chord and counting edges in the two smaller graphs. The public Lean theorem takes only the hypothesis $6\le n$ and supplies an extremal witness and a universal upper bound for each class.
+\end{abstract}
+\input{sections/s1}
+\input{sections/s2}
+\input{sections/s3}
+\input{sections/s4}
+\input{sections/s5}
+\input{sections/s6}
+\input{sections/s7}
+\input{sections/s8}
+\input{sections/s9}
+\section*{Use of AI tools}
+ChatGPT assisted with the research baseline, the vertex-merging argument,
+the one-step induction and manuscript preparation. Claude reviewed the
+mathematical arguments and reported finite checks. Gemini reviewed the
+written proof and flagged Jandhyala's preprint. Codex assisted with the
+Lean implementation, computational checks, formal verification, literature
+checks, manuscript revision and release preparation. Qingkang Geng is the
+sole author. Further details are in \path{AI_DISCLOSURE.md} in the
+accompanying repository.
+\input{references}
+BibTeX references (\path{references/REFERENCES.bib}) \textperiodcentered{} Source and version notes (\path{references/CITATION_NOTES.md})
+\end{document}

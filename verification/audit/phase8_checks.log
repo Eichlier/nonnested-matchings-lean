@@ -1,0 +1,13 @@
+@paper41 : ∀ {n : Nat} (G : OrderedGraph n) (g : MergeGap G),
+  ¬Occurs G Pattern.M1 →
+    ¬Occurs G Pattern.M2 → ¬Occurs G Pattern.M3 → ¬Adj G (g.p + 1) (g.p + 2) ∧ commonCount G (g.p + 1) (g.p + 2) ≤ 2
+@merge_local_strong : ∀ {n : Nat} {G : OrderedGraph n},
+  AvoidStrong G → ∀ (g : MergeGap G), ¬Adj G (g.p + 1) (g.p + 2) ∧ commonCount G (g.p + 1) (g.p + 2) ≤ 2
+@CP.Split.crossing_bound_by_split : ∀ {n : Nat},
+  5 ≤ n → ∀ (G : OrderedGraph n), ¬Occurs G Pattern.M5 → edgeCount G + 10 ≤ 4 * n
+@maxima_of_capoyleasPach : ∀ {n : Nat}, 6 ≤ n → IsMaximumSize AvoidStrong (2 * n) ∧ IsMaximumSize AvoidWeak (2 * n)
+'Phase8.paper41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem16.merge_local_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem16.CP.Split.crossing_bound_by_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem16.maxima_of_capoyleasPach' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

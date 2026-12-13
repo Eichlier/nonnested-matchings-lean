@@ -1,0 +1,22 @@
+\section{Structural properties of short edges}\label{sec:3}
+
+Let $s_d$ count the edges of length $d$, let $S=s_1+s_2$, and let $L$ count the edges of length at least three. Thus $e(G)=S+L$. Throughout this section $G$ avoids strong non-nested three-matchings.
+
+For $n\ge6$, \cite[Lemma 2.8, p. 10]{BFT} bounds the total number of short edges. Its proof bounds each length separately. Lemmas 3.1 and 3.2 rederive the counts and the two runs of unit edges used in \cite[Lemma 4]{J}. The rest of Jandhyala's short-star classification is unnecessary for the merge. We give the endpoint argument because it produces the exterior witnesses used in \S{}4.
+
+\begin{lemma}\label{stmt:3.1}
+Both $s_1$ and $s_2$ are at most four.
+\end{lemma}
+
+\begin{proof} Suppose five edges of a fixed length start at $x_1<\cdots<x_5$. For length one, those starting at $x_1,x_3,x_5$ are separated. For length two consider the gaps $x_3-x_1$ and $x_5-x_3$, both at least two. If both exceed two, the same three edges give $M_1$. If the first equals two then $x_2=x_1+1$. The first two edges cross and end before $x_5$ because $x_2+2=x_1+3<x_5$. With the last edge they give $M_3$. In the remaining case the first gap exceeds two and the second is two. Now $x_4=x_3+1$ and $x_5=x_3+2$. The fourth and fifth edges cross, and the first ends before either begins, giving $M_2$. \end{proof}
+
+\begin{lemma}\label{stmt:3.2}
+If $S=8$, the unit edges form exactly two runs of two edges each. Writing $p<q$ for their middle vertices, these edges are
+\[
+(p-1,p),\quad(p,p+1),\quad(q-1,q),\quad(q,q+1),\qquad q-p\ge3.
+\]
+\end{lemma}
+
+\begin{proof} Lemma~\ref{stmt:3.1} forces $s_1=s_2=4$. Let $a<b<c<d$ be the four unit starts. If $b>a+1$, the starts $a,b,d$ give three separated edges, since $d\ge b+2$. If $d>c+1$, the starts $a,c,d$ do the same. Hence $b=a+1$ and $d=c+1$.
+
+If $c=a+2$, the four unit edges occupy five consecutive vertices. Translate the first of these to 0 and use signed relative coordinates. A two-step edge starting at $x\le-2$ is separated from both $(1,2)$ and $(3,4)$. One starting at $x\ge4$ is separated from $(0,1)$ and $(2,3)$. Thus the only possible starts are $-1,0,1,2,3$, subject to the vertex boundary. The edges starting at $-1,0$ cross, and together with $(3,4)$ give $M_3$. Those starting at $2,3$ cross, and together with $(0,1)$ give $M_2$. At most one from each pair and the remaining central start can occur. This gives $s_2\le3$, a contradiction. Therefore $c\ge a+3$. Taking $p=a+1$ and $q=c+1$ proves the assertion, including the separation of the runs. \end{proof}

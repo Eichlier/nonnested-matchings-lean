@@ -1,0 +1,281 @@
+{
+  "case": null,
+  "core_orders": {
+    "8": {
+      "attempted_interior_edge": 28,
+      "attempted_three_common": 300,
+      "attempted_two_left": 42,
+      "attempted_two_right": 42
+    },
+    "9": {
+      "attempted_interior_edge": 84,
+      "attempted_three_common": 1225,
+      "attempted_two_left": 140,
+      "attempted_two_right": 140
+    },
+    "10": {
+      "attempted_interior_edge": 210,
+      "attempted_three_common": 3920,
+      "attempted_two_left": 378,
+      "attempted_two_right": 378
+    }
+  },
+  "platform": "Windows-11-10.0.22621-SP0",
+  "program_sha256": "b640b7162929591b982bf38b2685c37218661d94b68a3298f7ece3a7166a9037",
+  "python": "3.12.16",
+  "short_orders": {
+    "8": {
+      "complete_long_extensions_of_unpruned_skeletons": {
+        "strong_accepted": 992,
+        "strong_attains_2n": 9,
+        "strong_merge_loss_2": 992,
+        "strong_size_10": 55,
+        "strong_size_11": 154,
+        "strong_size_12": 260,
+        "strong_size_13": 271,
+        "strong_size_14": 171,
+        "strong_size_15": 60,
+        "strong_size_16": 9,
+        "strong_size_8": 1,
+        "strong_size_9": 11,
+        "tested_extensions": 32768,
+        "weak_accepted": 480,
+        "weak_attains_2n": 1,
+        "weak_merge_loss_2": 480,
+        "weak_size_10": 43,
+        "weak_size_11": 101,
+        "weak_size_12": 140,
+        "weak_size_13": 116,
+        "weak_size_14": 55,
+        "weak_size_15": 13,
+        "weak_size_16": 1,
+        "weak_size_8": 1,
+        "weak_size_9": 10
+      },
+      "counts": {
+        "candidates_after_short_filter": 16,
+        "eight_short_subsets": 1287,
+        "loss_2": 12,
+        "strong_free_one_long": 11,
+        "strong_free_zero_long": 1,
+        "weak_free": 11
+      },
+      "first_strong_free_eight_short": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "raw_candidate_graphs_S8_before_pruning": 42172416
+    },
+    "9": {
+      "counts": {
+        "candidates_after_short_filter": 66,
+        "eight_short_subsets": 6435,
+        "loss_1": 15,
+        "loss_2": 35,
+        "strong_free_one_long": 47,
+        "strong_free_zero_long": 3,
+        "weak_free": 47
+      },
+      "first_strong_free_eight_short": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "10": {
+      "counts": {
+        "candidates_after_short_filter": 174,
+        "eight_short_subsets": 24310,
+        "loss_1": 62,
+        "loss_2": 69,
+        "strong_free_one_long": 125,
+        "strong_free_zero_long": 6,
+        "weak_free": 125
+      },
+      "first_strong_free_eight_short": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "11": {
+      "counts": {
+        "candidates_after_short_filter": 370,
+        "eight_short_subsets": 75582,
+        "loss_1": 160,
+        "loss_2": 115,
+        "strong_free_one_long": 265,
+        "strong_free_zero_long": 10,
+        "weak_free": 265
+      },
+      "first_strong_free_eight_short": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "12": {
+      "counts": {
+        "candidates_after_short_filter": 690,
+        "eight_short_subsets": 203490,
+        "loss_1": 331,
+        "loss_2": 174,
+        "strong_free_one_long": 490,
+        "strong_free_zero_long": 15,
+        "weak_free": 490
+      },
+      "first_strong_free_eight_short": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "total_failures": 0
+}

@@ -1,0 +1,20 @@
+\section{Definitions and forbidden patterns}\label{sec:2}
+
+An ordered graph is a simple graph on $[n]=\{1,\ldots,n\}$ with its natural order. Write $ij$ for the edge with endpoints $i<j$. Its \textbf{length} is $j-i$ in the current vertex order. A matching consists of vertex-disjoint edges. For edges $(a,A),(b,B)$ of a matching with $a<b$, they are separated if $A<b$, crossing if $b<A<B$, and nested if $B<A$.
+
+An ordinary (here also \textbf{weak}) non-nested matching has no nested pair. A \textbf{strongly non-nested} matching is non-nested and admits a partition of the edges into blocks, with crossing within each block and separation between different blocks. An occurrence is witnessed by six distinct vertices in increasing order. Only the three selected edges must be present. The crossing-block description follows \cite[\S{}2.2, Figure 3]{BFT}. For independent non-nested edges, failure to cross forces separation, which accounts for the condition on different blocks.
+
+\begin{lemma}[patterns]\label{stmt:2.1}
+The following table lists every weak non-nested three-edge matching up to increasing relabeling. Its final column gives all the strong ones. In the crossing-pairs column the edges are numbered by increasing left endpoint.
+\end{lemma}
+
+\begin{center}\small\begin{tabular}{llll}\toprule
+Pattern & Edges on the six vertices & Crossing edge pairs & Strong\\\midrule
+$M_1$ & $12,34,56$ & none & yes \\
+$M_2$ & $12,35,46$ & $2,3$ & yes \\
+$M_3$ & $13,24,56$ & $1,2$ & yes \\
+$M_4$ & $13,25,46$ & $1,2$ and $2,3$ & no \\
+$M_5$ & $14,25,36$ & all three & yes \\
+\bottomrule\end{tabular}\end{center}
+
+\begin{proof} With left endpoints $a<b<c$, the corresponding right endpoints must satisfy $A<B<C$, since an inversion is exactly a nesting. Conversely these inequalities exclude nesting in a matching. In the ordered list of six endpoints, write L at a left endpoint and R at a right one. Each initial segment has at least as many L's as R's. The possibilities are LRLRLR, LRLLRR, LLRRLR, LLRLRR and LLLRRR. Pairing the $i$th L with the $i$th R gives the five rows. The crossing relation together with equality partitions the edges precisely in the four rows marked yes. In $M_4$ edges 1 and 3 are separated despite both crossing edge 2. Thus avoiding every weak pattern implies avoiding every strong pattern and $W_3(n)\le T_3(n)$. \end{proof}

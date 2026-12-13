@@ -1,0 +1,14 @@
+\section{Introduction}\label{sec:1}
+
+An ordered graph has a fixed linear order on its vertices. For a matching, this order distinguishes pairs of edges that are separated, crossing or nested. Write $W_3(n)$ for the maximum number of edges in an $n$-vertex ordered graph avoiding an ordinary non-nested three-edge matching, and $T_3(n)$ for the analogous maximum under strong non-nesting. The stronger condition on the forbidden matching permits a larger class of graphs. For $n\ge6$, Barát, Freschi and Tóth proved $2n\le W_3(n)\le T_3(n)\le2n+1$ and conjectured equality at the lower end in this case \cite[Theorem 2.5 and Conjecture 2.6]{BFT}. Jandhyala settled the three-matching case \cite[v2, Theorem 1]{J}.
+
+\begin{theorem}[Jandhyala]\label{stmt:1.1}
+For every integer $n\ge6$,
+\[
+W_3(n)=T_3(n)=2n.
+\]
+\end{theorem}
+
+The extra edge in the upper estimate has a specific source. In a graph avoiding the strong patterns, at most eight edges have length one or two \cite[Lemma 2.8]{BFT}. At most $2n-7$ have length at least three \cite[Corollary 2.7]{BFT}. If there are at most seven short edges, the two estimates sum to at most $2n$. With eight, the unit edges form two runs of length two \cite[Lemma 4]{J}. We use the two outer unit edges to find consecutive vertices whose identification costs at most two edges. The smaller ordered graph still avoids the same matchings. This gives a one-step induction on the original graph, before any missing edges are filled.
+
+The formalization connects two inductions. The first proves the crossing estimate used to bound the long edges. At a deep chord from the first vertex, the induction compares the graph with two smaller marked graphs. If no such chord is present, it merges the first two vertices. The second applies the vertex merge when the short-edge bound is attained. It applies to any class contained in the strong-avoidance class and closed under merging consecutive vertices. Instantiating it for the two classes gives the two upper bounds; one construction attains both. Sections 2--4 develop the merge, \S{}5 proves the crossing and long-edge bounds, and \S{}6 assembles the theorem. Section 7 gives the Lean interfaces and the verification record. Section 8 compares the proof with Jandhyala's fixed v2 release.

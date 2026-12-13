@@ -1,0 +1,703 @@
+{
+  "python": "3.12.16",
+  "zero_based": true,
+  "random_seed": null,
+  "shapes": [
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "weak": true,
+      "strong": true,
+      "M5": false,
+      "paper_pattern": 1
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "weak": true,
+      "strong": true,
+      "M5": false,
+      "paper_pattern": 2
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "weak": true,
+      "strong": true,
+      "M5": false,
+      "paper_pattern": 3
+    },
+    {
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "weak": true,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": 4
+    },
+    {
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "weak": true,
+      "strong": true,
+      "M5": true,
+      "paper_pattern": 5
+    },
+    {
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    },
+    {
+      "edges": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "weak": false,
+      "strong": false,
+      "M5": false,
+      "paper_pattern": null
+    }
+  ],
+  "endpoint_tuples": 46656,
+  "census": [
+    {
+      "n": 5,
+      "all_graphs": 1024,
+      "classes": {
+        "weak": {
+          "avoiding": 1024,
+          "maximum": 10,
+          "attaining": 1,
+          "total_histogram": {
+            "0": 1,
+            "1": 10,
+            "2": 45,
+            "3": 120,
+            "4": 210,
+            "5": 252,
+            "6": 210,
+            "7": 120,
+            "8": 45,
+            "9": 10,
+            "10": 1
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {}
+        },
+        "strong": {
+          "avoiding": 1024,
+          "maximum": 10,
+          "attaining": 1,
+          "total_histogram": {
+            "0": 1,
+            "1": 10,
+            "2": 45,
+            "3": 120,
+            "4": 210,
+            "5": 252,
+            "6": 210,
+            "7": 120,
+            "8": 45,
+            "9": 10,
+            "10": 1
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {}
+        },
+        "M5": {
+          "avoiding": 1024,
+          "maximum": 10,
+          "attaining": 1,
+          "total_histogram": {
+            "0": 1,
+            "1": 10,
+            "2": 45,
+            "3": 120,
+            "4": 210,
+            "5": 252,
+            "6": 210,
+            "7": 120,
+            "8": 45,
+            "9": 10,
+            "10": 1
+          },
+          "long_histogram": {}
+        }
+      }
+    },
+    {
+      "n": 6,
+      "all_graphs": 32768,
+      "classes": {
+        "weak": {
+          "avoiding": 18304,
+          "maximum": 12,
+          "attaining": 9,
+          "total_histogram": {
+            "0": 1,
+            "1": 15,
+            "2": 105,
+            "3": 450,
+            "4": 1305,
+            "5": 2678,
+            "6": 3960,
+            "7": 4224,
+            "8": 3205,
+            "9": 1675,
+            "10": 567,
+            "11": 110,
+            "12": 9
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {}
+        },
+        "strong": {
+          "avoiding": 19936,
+          "maximum": 12,
+          "attaining": 15,
+          "total_histogram": {
+            "0": 1,
+            "1": 15,
+            "2": 105,
+            "3": 451,
+            "4": 1317,
+            "5": 2741,
+            "6": 4149,
+            "7": 4580,
+            "8": 3641,
+            "9": 2022,
+            "10": 740,
+            "11": 159,
+            "12": 15
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {}
+        },
+        "M5": {
+          "avoiding": 28672,
+          "maximum": 14,
+          "attaining": 3,
+          "total_histogram": {
+            "0": 1,
+            "1": 15,
+            "2": 105,
+            "3": 454,
+            "4": 1353,
+            "5": 2937,
+            "6": 4785,
+            "7": 5940,
+            "8": 5643,
+            "9": 4081,
+            "10": 2211,
+            "11": 870,
+            "12": 235,
+            "13": 39,
+            "14": 3
+          },
+          "long_histogram": {
+            "0": 512,
+            "1": 3072,
+            "2": 7680,
+            "3": 9728,
+            "4": 6144,
+            "5": 1536
+          }
+        }
+      }
+    },
+    {
+      "n": 7,
+      "all_graphs": 2097152,
+      "classes": {
+        "weak": {
+          "avoiding": 292352,
+          "maximum": 14,
+          "attaining": 50,
+          "total_histogram": {
+            "0": 1,
+            "1": 21,
+            "2": 210,
+            "3": 1295,
+            "4": 5418,
+            "5": 16108,
+            "6": 34881,
+            "7": 55685,
+            "8": 65704,
+            "9": 56908,
+            "10": 35527,
+            "11": 15440,
+            "12": 4385,
+            "13": 719,
+            "14": 50
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {}
+        },
+        "strong": {
+          "avoiding": 359936,
+          "maximum": 14,
+          "attaining": 122,
+          "total_histogram": {
+            "0": 1,
+            "1": 21,
+            "2": 210,
+            "3": 1302,
+            "4": 5526,
+            "5": 16847,
+            "6": 37830,
+            "7": 63308,
+            "8": 79125,
+            "9": 73363,
+            "10": 49606,
+            "11": 23694,
+            "12": 7548,
+            "13": 1433,
+            "14": 122
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {}
+        },
+        "M5": {
+          "avoiding": 1163264,
+          "maximum": 18,
+          "attaining": 14,
+          "total_histogram": {
+            "0": 1,
+            "1": 21,
+            "2": 210,
+            "3": 1323,
+            "4": 5866,
+            "5": 19397,
+            "6": 49504,
+            "7": 99619,
+            "8": 160160,
+            "9": 207207,
+            "10": 216216,
+            "11": 181545,
+            "12": 121758,
+            "13": 64351,
+            "14": 26216,
+            "15": 7945,
+            "16": 1687,
+            "17": 224,
+            "18": 14
+          },
+          "long_histogram": {
+            "0": 2048,
+            "1": 20480,
+            "2": 92160,
+            "3": 231424,
+            "4": 344064,
+            "5": 301056,
+            "6": 143360,
+            "7": 28672
+          }
+        }
+      }
+    },
+    {
+      "n": 8,
+      "all_graphs": 268435456,
+      "classes": {
+        "weak": {
+          "avoiding": 4175616,
+          "maximum": 16,
+          "attaining": 227,
+          "total_histogram": {
+            "0": 1,
+            "1": 28,
+            "2": 378,
+            "3": 3136,
+            "4": 17549,
+            "5": 69621,
+            "6": 201954,
+            "7": 436942,
+            "8": 713504,
+            "9": 883648,
+            "10": 828212,
+            "11": 581518,
+            "12": 299599,
+            "13": 109183,
+            "14": 26384,
+            "15": 3732,
+            "16": 227
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {
+            "8": 1,
+            "9": 10,
+            "10": 43,
+            "11": 101,
+            "12": 140,
+            "13": 116,
+            "14": 55,
+            "15": 13,
+            "16": 1
+          }
+        },
+        "strong": {
+          "avoiding": 5823872,
+          "maximum": 16,
+          "attaining": 739,
+          "total_histogram": {
+            "0": 1,
+            "1": 28,
+            "2": 378,
+            "3": 3164,
+            "4": 18085,
+            "5": 74206,
+            "6": 225102,
+            "7": 514025,
+            "8": 892845,
+            "9": 1184565,
+            "10": 1198029,
+            "11": 915303,
+            "12": 518622,
+            "13": 210941,
+            "14": 58135,
+            "15": 9704,
+            "16": 739
+          },
+          "long_histogram": {},
+          "eight_short_histogram": {
+            "8": 1,
+            "9": 11,
+            "10": 55,
+            "11": 154,
+            "12": 260,
+            "13": 271,
+            "14": 171,
+            "15": 60,
+            "16": 9
+          }
+        },
+        "M5": {
+          "avoiding": 59834368,
+          "maximum": 22,
+          "attaining": 84,
+          "total_histogram": {
+            "0": 1,
+            "1": 28,
+            "2": 378,
+            "3": 3248,
+            "4": 19838,
+            "5": 91356,
+            "6": 328900,
+            "7": 948208,
+            "8": 2225454,
+            "9": 4300744,
+            "10": 6895252,
+            "11": 9212112,
+            "12": 10273016,
+            "13": 9553064,
+            "14": 7380024,
+            "15": 4703440,
+            "16": 2445961,
+            "17": 1021020,
+            "18": 333858,
+            "19": 82368,
+            "20": 14418,
+            "21": 1596,
+            "22": 84
+          },
+          "long_histogram": {
+            "0": 8192,
+            "1": 122880,
+            "2": 860160,
+            "3": 3497984,
+            "4": 8945664,
+            "5": 14843904,
+            "6": 15974400,
+            "7": 10764288,
+            "8": 4128768,
+            "9": 688128
+          }
+        }
+      }
+    }
+  ],
+  "perturbation": [
+    {
+      "n": 9,
+      "base_size": 18,
+      "one_addition": 18,
+      "one_deletion_two_additions": 2754,
+      "distinct_graphs": 2772,
+      "edges_in_every_candidate": 19,
+      "containing_strong_pattern": 2772
+    },
+    {
+      "n": 10,
+      "base_size": 20,
+      "one_addition": 25,
+      "one_deletion_two_additions": 6000,
+      "distinct_graphs": 6025,
+      "edges_in_every_candidate": 21,
+      "containing_strong_pattern": 6025
+    },
+    {
+      "n": 11,
+      "base_size": 22,
+      "one_addition": 33,
+      "one_deletion_two_additions": 11616,
+      "distinct_graphs": 11649,
+      "edges_in_every_candidate": 23,
+      "containing_strong_pattern": 11649
+    },
+    {
+      "n": 12,
+      "base_size": 24,
+      "one_addition": 42,
+      "one_deletion_two_additions": 20664,
+      "distinct_graphs": 20706,
+      "edges_in_every_candidate": 25,
+      "containing_strong_pattern": 20706
+    }
+  ]
+}

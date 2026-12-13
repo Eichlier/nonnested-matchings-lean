@@ -1,0 +1,844 @@
+module	declaration	kind	unsafe	partial	collectAxioms
+Problem16.BasicLemmas	Problem16.Common	def	false	false	
+Problem16.BasicLemmas	Problem16.Common.eq_1	theorem	false	false	
+Problem16.BasicLemmas	Problem16.FourRun	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap	inductive	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap._sizeOf_1	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap._sizeOf_inst	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.casesOn	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.l	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.leftEdge	theorem	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.mk	constructor	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.mk._flat_ctor	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.mk.inj	theorem	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.mk.injEq	theorem	false	false	propext
+Problem16.BasicLemmas	Problem16.MergeGap.mk.sizeOf_spec	theorem	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.noConfusion	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.noConfusionType	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.p	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.q	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.r	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.rec	recursor	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.recOn	def	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.rightEdge	theorem	false	false	
+Problem16.BasicLemmas	Problem16.MergeGap.space	theorem	false	false	
+Problem16.BasicLemmas	Problem16.adj_merge_iff	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.adj_merge_iff._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_left	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_left._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_left._proof_2	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_left._proof_3	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_left._proof_4	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_right	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_right._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_right._proof_2	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_right._proof_3	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_right._proof_4	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.at_most_one_right._proof_5	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.collapseIndex	def	false	false	
+Problem16.BasicLemmas	Problem16.collapseIndex._cstage1	def	true	false	
+Problem16.BasicLemmas	Problem16.collapseIndex._cstage2	def	true	false	
+Problem16.BasicLemmas	Problem16.collapseIndex.eq_1	theorem	false	false	
+Problem16.BasicLemmas	Problem16.collapse_fiber	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.collapse_fiber._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.collapse_fiber._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.collapse_fiber._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.collapse_fiber._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.commonCount	def	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.common_neighbor_outside	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.common_neighbor_outside._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.common_neighbor_outside._proof_2	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.common_neighbor_outside._proof_3	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.common_neighbor_outside._proof_4	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.edge_length_cases	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.forward_of_adj_lt	theorem	false	false	
+Problem16.BasicLemmas	Problem16.four_run_short_le_seven	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_run_two_step_le_three	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_run_two_step_le_three._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_run_two_step_le_three._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_run_two_step_le_three._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_run_two_step_le_three._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_run_two_step_le_three._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_run_two_step_le_three._proof_6	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_units_pair_up	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_units_pair_up._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_units_pair_up._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_units_pair_up._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_units_pair_up._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_units_pair_up._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.four_units_pair_up.match_1	def	false	false	propext
+Problem16.BasicLemmas	Problem16.gap_of_many_short	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.gap_of_many_short._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.gap_of_many_short._proof_2	theorem	false	false	propext
+Problem16.BasicLemmas	Problem16.gap_of_many_short._proof_3	theorem	false	false	propext
+Problem16.BasicLemmas	Problem16.gap_of_many_short._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.gap_of_many_short._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.gap_of_many_short._proof_6	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.indicator	def	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.indicator.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.local_incidence_loss	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.lt_of_collapse_lt	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.lt_of_collapse_lt._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.lt_of_collapse_lt._proof_2	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.lt_of_collapse_lt._proof_3	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.lt_of_collapse_lt._proof_4	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.mergeAdjacent	def	false	false	
+Problem16.BasicLemmas	Problem16.merge_local_strong	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.merge_local_strong._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.merge_local_strong._proof_2	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.merge_local_strong._proof_3	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.merge_local_weak	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.merge_preserves_strong	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.merge_preserves_weak	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.merged_neighbors_union	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.merged_neighbors_union._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.merged_neighbors_union._proof_2	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.merged_neighbors_union._proof_3	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.merged_neighbors_union._proof_4	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.middle_independent	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.ordered_sample	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.pattern_lifts	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.rejectM1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.rejectM1._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.rejectM2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.rejectM2._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.rejectM3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.rejectM3._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.strong_merge_pair_of_many_short	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.strong_merge_pair_of_many_short._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.strong_short_bounds	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_count_le_four	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_count_le_four._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_count_le_four._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_count_le_four._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_count_le_four._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_count_le_four._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_count_le_four._proof_6	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_window	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_window._proof_1	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_window._proof_2	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_window._proof_3	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.two_step_window._proof_4	theorem	false	false	propext Quot.sound
+Problem16.BasicLemmas	Problem16.unit_count_le_four	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.unit_count_le_four._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.unit_count_le_four._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.weak_merge_pair_of_many_short	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.BasicLemmas	Problem16.weak_short_bounds	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram	inductive	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram._sizeOf_1	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram._sizeOf_inst	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.ap	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.aq	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.bq	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.casesOn	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.cut	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.graph	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.mk	constructor	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.mk._flat_ctor	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.mk.inj	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.mk.injEq	theorem	false	false	propext
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.mk.sizeOf_spec	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.noConfusion	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.noConfusionType	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.pb	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.pp	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.pq	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.qq	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rec	recursor	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.recOn	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_2	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_3	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_4	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_5	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_6	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_7	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_8	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.eq_9	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.match_1	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Diagram.rel.match_1._cstage1	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex	inductive	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex._sizeOf_1	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex._sizeOf_inst	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.a	constructor	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.a.sizeOf_spec	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.b	constructor	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.b.sizeOf_spec	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.casesOn	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.noConfusion	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.noConfusionType	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.p	constructor	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.p.inj	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.p.injEq	theorem	false	false	propext
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.p.sizeOf_spec	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.q	constructor	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.q.inj	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.q.injEq	theorem	false	false	propext
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.q.sizeOf_spec	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.rec	recursor	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.Vertex.recOn	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.activeCol	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.activeCol.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.activeRow	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.activeRow.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.count_diagram	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.count_diagram._proof_15	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_15	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_21	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_22	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_23	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.crossing_bound_by_split._proof_24	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.forward_diagram	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.forward_diagram._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_21	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_22	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_23	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.graph_roundtrip._proof_24	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_21	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_22	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.incidence_antichain._proof_23	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.instDecidableEqVertex	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.instDecidableEqVertex._cstage1	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.instDecidableEqVertex._cstage2	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.label	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.label._cstage1	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.label._cstage2	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.label.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.leftChild	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.leftChild._cstage1	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.leftChild._cstage2	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.leftChild.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_21	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_22	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_23	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_24	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_25	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_26	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_27	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_28	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_29	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_30	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_31	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_32	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_33	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_34	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_35	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts._proof_36	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.left_lifts.match_1	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.ofGraph	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.ofGraph._cstage1	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.ofGraph._cstage2	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.ofGraph.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_21	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rel_ordered._proof_22	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rightChild	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.rightChild._cstage1	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.rightChild._cstage2	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.rightChild.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_21	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_22	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_23	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_24	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_25	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_26	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_27	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_28	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_29	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_30	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_31	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_32	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_33	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_34	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_35	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts._proof_36	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.right_lifts.match_1	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.rooted_cut_step._proof_21	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_count._proof_15	theorem	false	false	propext
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_count._proof_16	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_step	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_step._proof_15	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_step._proof_16	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_step._proof_17	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_step._proof_18	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.Split.two_child_step._proof_19	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.alternates	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.alternates.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.alternates_iff_opposite_arcs	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.alternates_iff_opposite_arcs._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.count_at_most_three	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.count_at_most_three._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossers_incomparable	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossers_incomparable._proof_1	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossers_incomparable._proof_2	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossers_incomparable._proof_3	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossers_incomparable._proof_4	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossers_incomparable._proof_5	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossers_incomparable._proof_6	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossing_bound	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossing_bound._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossing_bound._proof_2	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossing_bound._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.crossing_bound._proof_4	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.cut_grid_antichain	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.cut_grid_antichain._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.cut_grid_antichain._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.cut_grid_antichain._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_1	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_10	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_11	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_12	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_13	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_14	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_15	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_16	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_2	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_6	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_7	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_8	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.exterior_unique._proof_9	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.interior_candidates	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.interior_candidates._proof_1	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.interior_candidates._proof_2	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.interior_candidates._proof_3	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_6	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_7	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.light_pair._proof_8	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.lineGap._cstage1	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.lineGap._cstage2	def	true	false	
+Problem16.CapoyleasPach	Problem16.CP.lineGap.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	Problem16.CP.lineGap_factor	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_factor._proof_1	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_1	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_2	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_4	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_5	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_6	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_7	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_8	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.lineGap_sign._proof_9	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.m5_iff_three_crossings	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.m5_iff_three_crossings._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.minimal_chord	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.parabola_crossing_iff	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.parabola_crossing_iff._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_6	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_7	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.rank_layer_count._proof_8	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	Problem16.CP.straddles	def	false	false	
+Problem16.CapoyleasPach	Problem16.CP.straddles.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_2	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_3	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_4	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_5	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_6	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_7	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_8	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.eq_9	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.splitter	def	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.splitter._cstage1	def	true	false	lcProof
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.splitter._cstage2	def	true	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.Diagram.rel.match_1.splitter._rarg._cstage2	def	true	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.coordinate_cases	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.coordinate_cases._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.coordinate_cases._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.coordinate_cases._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._@.Problem16.CapoyleasPach._hyg.1051	def	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_1._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_10._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_11._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_12._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_13._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_14._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_2._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_3._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_4._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_5._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_6._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_7._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_8._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex._proof_9._@.Problem16.CapoyleasPach._hyg.1051	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex.match_1._@.Problem16.CapoyleasPach._hyg.1051	def	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex.match_1.«_@».Problem16.CapoyleasPach._hyg.1051._cstage1	def	true	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex.«_@».Problem16.CapoyleasPach._hyg.1051._cstage1	def	true	false	lcProof
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.decEqVertex.«_@».Problem16.CapoyleasPach._hyg.1051._cstage2	def	true	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_a	theorem	false	false	propext
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_b	theorem	false	false	propext
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_p	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_p._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_q	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_q._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_q._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_q._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_q._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.leftSize	def	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.leftSize.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.left_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep._proof_17	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep._proof_18	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep._proof_19	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep._proof_20	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.padWrap	def	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.projectP	def	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.projectP._cstage1	def	true	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.projectP._cstage2	def	true	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.projectP.eq_1	theorem	false	false	
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rect	def	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rect.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rightSize	def	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rightSize.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.right_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut._proof_16	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut._proof_17	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut._proof_18	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_blocks	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_blocks._proof_15	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_interval	theorem	false	false	propext
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.weight	def	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.weight.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_mono	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_safe	theorem	false	false	propext Quot.sound
+Problem16.CapoyleasPach	_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_safe._proof_15	theorem	false	false	propext Quot.sound
+Problem16.Definitions	Problem16.Adj	def	false	false	
+Problem16.Definitions	Problem16.Edge	inductive	false	false	
+Problem16.Definitions	Problem16.Edge.IsLong	def	false	false	
+Problem16.Definitions	Problem16.Edge.IsShort	def	false	false	
+Problem16.Definitions	Problem16.Edge._sizeOf_1	def	false	false	
+Problem16.Definitions	Problem16.Edge._sizeOf_inst	def	false	false	
+Problem16.Definitions	Problem16.Edge.casesOn	def	false	false	
+Problem16.Definitions	Problem16.Edge.isLong_iff_not_isShort	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.Edge.isLong_iff_not_isShort._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.Edge.left	def	false	false	
+Problem16.Definitions	Problem16.Edge.length	def	false	false	
+Problem16.Definitions	Problem16.Edge.length._cstage1	def	true	false	
+Problem16.Definitions	Problem16.Edge.length._cstage2	def	true	false	
+Problem16.Definitions	Problem16.Edge.length._rarg._cstage2	def	true	false	
+Problem16.Definitions	Problem16.Edge.mk	constructor	false	false	
+Problem16.Definitions	Problem16.Edge.mk._flat_ctor	def	false	false	
+Problem16.Definitions	Problem16.Edge.mk.inj	theorem	false	false	
+Problem16.Definitions	Problem16.Edge.mk.injEq	theorem	false	false	propext
+Problem16.Definitions	Problem16.Edge.mk.sizeOf_spec	theorem	false	false	
+Problem16.Definitions	Problem16.Edge.noConfusion	def	false	false	
+Problem16.Definitions	Problem16.Edge.noConfusionType	def	false	false	
+Problem16.Definitions	Problem16.Edge.ordered	theorem	false	false	
+Problem16.Definitions	Problem16.Edge.rec	recursor	false	false	
+Problem16.Definitions	Problem16.Edge.recOn	def	false	false	
+Problem16.Definitions	Problem16.Edge.right	def	false	false	
+Problem16.Definitions	Problem16.Forward	def	false	false	
+Problem16.Definitions	Problem16.OrderedGraph	def	false	false	
+Problem16.Definitions	Problem16.forward_bounds	theorem	false	false	
+Problem16.Definitions	Problem16.forward_iff_edge	theorem	false	false	
+Problem16.Definitions	Problem16.lengthCount	def	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.mem_length_positions_iff	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.mem_length_positions_iff._proof_1	theorem	false	false	propext Quot.sound
+Problem16.Definitions	Problem16.mem_length_positions_iff._proof_2	theorem	false	false	propext Quot.sound
+Problem16.Definitions	Problem16.mem_length_positions_iff._proof_3	theorem	false	false	propext Quot.sound
+Problem16.Definitions	Problem16.mem_positions	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.positions	def	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.positions.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.positions_sorted	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.Definitions	Problem16.shortCount	def	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.AvoidStrong	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.AvoidStrong.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.AvoidWeak	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.AvoidWeak.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Crosses	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Crosses.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Independent	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Independent.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.M4_weak_only	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.M4_weak_only._proof_3	theorem	false	false	propext Quot.sound
+Problem16.ForbiddenPatterns	Problem16.Matching3	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Matching3._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Matching3._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Matching3.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Nests	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Nests.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Occurs	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Occurs.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern	inductive	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M1	constructor	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M1.sizeOf_spec	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M2	constructor	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M2.sizeOf_spec	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M3	constructor	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M3.sizeOf_spec	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M4	constructor	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M4.sizeOf_spec	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M5	constructor	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.M5.sizeOf_spec	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern._sizeOf_1	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern._sizeOf_inst	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.casesOn	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.noConfusion	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.noConfusion._cstage1	def	true	false	lcUnreachable
+Problem16.ForbiddenPatterns	Problem16.Pattern.noConfusion._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.noConfusion._rarg._closed_1._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.noConfusion._rarg._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.noConfusion._rarg._lambda_1._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.noConfusionType	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.ofNat	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.ofNat._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.ofNat._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.ofNat_toCtorIdx	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.rec	recursor	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.recOn	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.shape	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.shape.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.shape.eq_2	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.shape.eq_3	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.shape.eq_4	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.shape.eq_5	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.toCtorIdx	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.toCtorIdx._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Pattern.toCtorIdx._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.Realizes	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Realizes.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Separated	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.Separated.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.Shape	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.StrongShape	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.StrongShape._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.StrongShape._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.WeakShape	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.WeakShape._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.WeakShape._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.WeakShape.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.avoidStrong_iff	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.avoidStrong_iff._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.avoidStrong_iff._proof_4	theorem	false	false	propext
+Problem16.ForbiddenPatterns	Problem16.avoidStrong_iff._proof_5	theorem	false	false	propext
+Problem16.ForbiddenPatterns	Problem16.avoidStrong_iff._proof_6	theorem	false	false	propext
+Problem16.ForbiddenPatterns	Problem16.avoidWeak_iff	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.avoidWeak_iff._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.avoidWeak_iff._proof_4	theorem	false	false	propext
+Problem16.ForbiddenPatterns	Problem16.avoidWeak_iff._proof_5	theorem	false	false	propext
+Problem16.ForbiddenPatterns	Problem16.avoidWeak_iff._proof_6	theorem	false	false	propext
+Problem16.ForbiddenPatterns	Problem16.avoidWeak_implies_avoidStrong	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.increasingSix	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.increasingSix.eq_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.independent_iff_endpoints	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.independent_iff_endpoints._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.independent_nonnested	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.independent_nonnested._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.instDecidableEqPattern	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.instDecidableEqPattern._cstage1	def	true	false	lcProof
+Problem16.ForbiddenPatterns	Problem16.instDecidableEqPattern._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.instDecidableEqPattern._proof_1	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.instDecidableEqPattern._proof_2	theorem	false	false	
+Problem16.ForbiddenPatterns	Problem16.instReprPattern	def	false	false	
+Problem16.ForbiddenPatterns	Problem16.instReprPattern._closed_1._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.instReprPattern._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.instReprPattern._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	Problem16.matching3_iff_six_distinct	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.matching3_iff_six_distinct._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.matching3_iff_six_distinct._proof_4	theorem	false	false	propext
+Problem16.ForbiddenPatterns	Problem16.matching3_iff_six_distinct._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.strongShape_iff_patterns	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.strongShape_iff_patterns._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.strongShape_iff_patterns._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.strongShape_iff_patterns._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.strongShape_iff_patterns._proof_6	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.strongShape_iff_patterns._proof_7	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_10	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_11	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_12	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_13	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_14	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_15	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_5	theorem	false	false	propext Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_6	theorem	false	false	propext Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_7	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_8	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.ForbiddenPatterns	Problem16.weakShape_iff_patterns._proof_9	theorem	false	false	propext Quot.sound
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern._@.Problem16.ForbiddenPatterns._hyg.411	def	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1._@.Problem16.ForbiddenPatterns._hyg.411	def	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.eq_1._@.Problem16.ForbiddenPatterns._hyg.411	theorem	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.eq_2._@.Problem16.ForbiddenPatterns._hyg.411	theorem	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.eq_3._@.Problem16.ForbiddenPatterns._hyg.411	theorem	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.eq_4._@.Problem16.ForbiddenPatterns._hyg.411	theorem	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.eq_5._@.Problem16.ForbiddenPatterns._hyg.411	theorem	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.splitter._@.Problem16.ForbiddenPatterns._hyg.411	def	false	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.splitter.«_@».Problem16.ForbiddenPatterns._hyg.411._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.splitter.«_@».Problem16.ForbiddenPatterns._hyg.411._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.splitter.«_@».Problem16.ForbiddenPatterns._hyg.411._rarg._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.match_1.«_@».Problem16.ForbiddenPatterns._hyg.411._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_1._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_10._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_11._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_12._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_13._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_14._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_15._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_16._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_17._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_18._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_19._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_2._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_20._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_21._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_22._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_23._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_24._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_25._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_26._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_27._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_28._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_29._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_3._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_30._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_31._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_32._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_4._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_5._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_6._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_7._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_8._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._closed_9._cstage2	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._cstage1	def	true	false	
+Problem16.ForbiddenPatterns	_private.Problem16.ForbiddenPatterns.0.Problem16.reprPattern.«_@».Problem16.ForbiddenPatterns._hyg.411._cstage2	def	true	false	
+Problem16.GlobalCounting	Problem16.Adj.eq_1	theorem	false	false	
+Problem16.GlobalCounting	Problem16.adj_self_false	theorem	false	false	
+Problem16.GlobalCounting	Problem16.edgeCount	def	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.five_vertex_bound	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.matrixCount	def	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.matrix_append	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.matrix_delete	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.matrix_delete._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.merge_edge_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.merge_edge_count._proof_1	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.merge_edge_count._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.merge_edge_count._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.merge_edge_count._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.merge_loss_le_two	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.merge_loss_le_two._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.orientations	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.outsidePos	def	false	false	
+Problem16.GlobalCounting	Problem16.outsidePos._cstage1	def	true	false	
+Problem16.GlobalCounting	Problem16.outsidePos._cstage2	def	true	false	
+Problem16.GlobalCounting	Problem16.outsidePos.eq_1	theorem	false	false	
+Problem16.GlobalCounting	Problem16.outside_coordinates	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.outside_coordinates._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.outside_coordinates._proof_2	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.outside_coordinates._proof_3	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.outside_coordinates._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.outside_forward	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.outside_forward._proof_1	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.outside_forward._proof_2	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.positions_size	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.selected_merge_no_internal	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.selected_merge_no_internal._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.selected_merge_no_internal._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.skipPos	def	false	false	
+Problem16.GlobalCounting	Problem16.skipPos._cstage1	def	true	false	
+Problem16.GlobalCounting	Problem16.skipPos._cstage2	def	true	false	
+Problem16.GlobalCounting	Problem16.skipPos.eq_1	theorem	false	false	
+Problem16.GlobalCounting	Problem16.skip_order	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.skip_order._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.skip_order._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.skip_order._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.skip_order._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.sumBelow	def	false	false	
+Problem16.GlobalCounting	Problem16.sumBelow._cstage1	def	true	false	
+Problem16.GlobalCounting	Problem16.sumBelow._cstage2	def	true	false	
+Problem16.GlobalCounting	Problem16.sumBelow._sunfold	def	false	false	
+Problem16.GlobalCounting	Problem16.sumBelow._unsafe_rec	def	false	true	
+Problem16.GlobalCounting	Problem16.sumBelow.eq_1	theorem	false	false	
+Problem16.GlobalCounting	Problem16.sumBelow.eq_2	theorem	false	false	
+Problem16.GlobalCounting	Problem16.sumBelow.match_1	def	false	false	
+Problem16.GlobalCounting	Problem16.sumBelow.match_1._cstage1	def	true	false	
+Problem16.GlobalCounting	Problem16.sum_add	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_add._proof_1	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_congr	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_congr._proof_1	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_congr._proof_2	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_delete	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_delete._proof_1	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_delete._proof_2	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_delete._proof_3	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_delete._proof_4	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_delete._proof_5	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_mono	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_mono._proof_1	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_mono._proof_2	theorem	false	false	propext Quot.sound
+Problem16.GlobalCounting	Problem16.sum_threshold	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.sum_threshold._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.sum_threshold._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.GlobalCounting	Problem16.sum_zero	theorem	false	false	propext
+Problem16.GlobalCounting	_private.Problem16.GlobalCounting.0.Problem16.sumBelow.match_1.eq_1	theorem	false	false	
+Problem16.GlobalCounting	_private.Problem16.GlobalCounting.0.Problem16.sumBelow.match_1.eq_2	theorem	false	false	
+Problem16.GlobalCounting	_private.Problem16.GlobalCounting.0.Problem16.sumBelow.match_1.splitter	def	false	false	
+Problem16.GlobalCounting	_private.Problem16.GlobalCounting.0.Problem16.sumBelow.match_1.splitter._cstage1	def	true	false	
+Problem16.GlobalCounting	_private.Problem16.GlobalCounting.0.Problem16.sumBelow.match_1.splitter._cstage2	def	true	false	
+Problem16.GlobalCounting	_private.Problem16.GlobalCounting.0.Problem16.sumBelow.match_1.splitter._rarg._cstage2	def	true	false	
+Problem16.LongEdgeBound	Problem16.CapoyleasPach3	def	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.LongBound3	def	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.capoyleasPach3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.capoyleasPach3._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fillShort	def	false	false	
+Problem16.LongEdgeBound	Problem16.fill_lengthCount	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_lengthCount._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_lengthCount._proof_2	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_lengthCount._proof_3	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_lengthCount._proof_4	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_lengthCount._proof_5	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_lengthCount._proof_6	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_longCount	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_longCount._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_preserves_no_M5	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_preserves_no_M5._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_preserves_no_M5._proof_2	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_preserves_no_M5._proof_3	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.fill_preserves_no_M5._proof_4	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.forward_fill	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.forward_fill._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.forward_fill._proof_2	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.forward_fill._proof_3	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.longBound3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.longBound_of_capoyleasPach	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.longBound_of_capoyleasPach._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.longCount	def	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.pairSum	def	false	false	
+Problem16.LongEdgeBound	Problem16.pairSum._cstage1	def	true	false	
+Problem16.LongEdgeBound	Problem16.pairSum._cstage2	def	true	false	
+Problem16.LongEdgeBound	Problem16.pairSum._lambda_1._cstage2	def	true	false	
+Problem16.LongEdgeBound	Problem16.pairSum.eq_1	theorem	false	false	
+Problem16.LongEdgeBound	Problem16.pairSum_add	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.pairSum_congr	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.shortCount.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.short_add_long	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.short_add_long._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LongEdgeBound	Problem16.short_add_long.match_1	def	false	false	
+Problem16.LongEdgeBound	Problem16.six_long_bound	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.six_long_bound._proof_1	theorem	false	false	propext
+Problem16.LongEdgeBound	Problem16.six_long_bound._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.six_long_bound._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.sum_single	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.sum_single._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.sum_single._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.sum_single._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	Problem16.sum_single._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	_private.Problem16.LongEdgeBound.0.Problem16.diagonal	def	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	_private.Problem16.LongEdgeBound.0.Problem16.diagonal.eq_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LongEdgeBound	_private.Problem16.LongEdgeBound.0.Problem16.diagonal_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	Problem16.initial_clique_count._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lowerGraph	def	false	false	
+Problem16.LowerBound	Problem16.lower_avoids_strong	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	Problem16.lower_avoids_weak	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	Problem16.lower_avoids_weak._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_avoids_weak._proof_2	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_avoids_weak._proof_3	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_avoids_weak._proof_4	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_avoids_weak._proof_5	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count._proof_2	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count._proof_3	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count._proof_4	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count._proof_5	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count._proof_6	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_edge_count._proof_7	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_forward	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_forward._proof_1	theorem	false	false	propext Quot.sound
+Problem16.LowerBound	Problem16.lower_witness	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	_private.Problem16.LowerBound.0.Problem16.initial_clique_count	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.LowerBound	_private.Problem16.LowerBound.0.Problem16.initial_clique_count._proof_2	theorem	false	false	propext Quot.sound
+Problem16.MainTheorem	Problem16.IsMaximumSize	def	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.caseA_upper	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.caseA_upper._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.maxima_of_capoyleasPach	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.six_maxima	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.six_maxima._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.six_maxima._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.six_maxima._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.strong_maximum_of_longBound	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.strong_maximum_of_longBound._proof_1	theorem	false	false	propext Quot.sound
+Problem16.MainTheorem	Problem16.strong_upper_of_longBound	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.strong_upper_of_longBound._proof_1	theorem	false	false	propext Quot.sound
+Problem16.MainTheorem	Problem16.weak_maximum_of_longBound	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.weak_maximum_of_longBound._proof_1	theorem	false	false	propext Quot.sound
+Problem16.MainTheorem	Problem16.weak_upper_of_longBound	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	Problem16.weak_upper_of_longBound._proof_1	theorem	false	false	propext Quot.sound
+Problem16.MainTheorem	_private.Problem16.MainTheorem.0.Problem16.upper_induction	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	_private.Problem16.MainTheorem.0.Problem16.upper_induction._proof_1	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	_private.Problem16.MainTheorem.0.Problem16.upper_induction._proof_2	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	_private.Problem16.MainTheorem.0.Problem16.upper_induction._proof_3	theorem	false	false	propext Classical.choice Quot.sound
+Problem16.MainTheorem	_private.Problem16.MainTheorem.0.Problem16.upper_induction._proof_4	theorem	false	false	propext Quot.sound

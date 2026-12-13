@@ -1,0 +1,10 @@
+release_theorem=Problem16.maxima_of_capoyleasPach
+verified_commit=6caaee842e9495688c1567e78c0e68dbb96942aa
+built_modules=9
+sources_unchanged=12
+scanned_lean_sources=9
+entry_and_four_projections=PASS
+matching_assertions=30 PASS
+phase5_matches=PROJECT_DECLARATIONS.tsv KERNEL_CLOSURE.tsv
+all_run_commands_exit=0
+result=PASS

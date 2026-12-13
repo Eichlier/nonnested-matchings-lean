@@ -1,0 +1,73 @@
+{
+  "full_scalar_census": {
+    "5": {
+      "weak": 1024,
+      "strong": 1024,
+      "M5": 1024
+    },
+    "6": {
+      "weak": 18304,
+      "strong": 19936,
+      "M5": 28672
+    }
+  },
+  "outer_M5_only": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "witness_l_p_q_r": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "raw_cut": {
+    "crossing": 0,
+    "children": [
+      3,
+      3
+    ],
+    "gain": 5
+  },
+  "padded_cut": {
+    "crossing": 1,
+    "children": [
+      4,
+      4
+    ],
+    "gain": 6
+  },
+  "weak_only_M4": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "cyclic_M5_checks": 15525
+}

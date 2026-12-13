@@ -1,0 +1,27 @@
+start=2026-12-03T16:57:25.239380+08:00
+cwd=<local path or invocation omitted>
+argv=<local path or invocation omitted>
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+exit=0
+start=2026-12-03T16:57:25.299770+08:00
+cwd=<local path or invocation omitted>
+argv=<local path or invocation omitted>
+6caaee842e9495688c1567e78c0e68dbb96942aa
+exit=0
+start=2026-12-03T16:57:25.362356+08:00
+cwd=<local path or invocation omitted>
+argv=<local path or invocation omitted>
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+exit=0
+platform=Windows-11-10.0.22621-SP0
+python=3.12.16
+toolchain=<local path or invocation omitted>
+lean_sha256=f59b0c515f65dbf96526279d77fb43152f76bdd77f5fb94f387b75139fafe68c
+lake_sha256=864d733fc2903cacaac67a5f705fa8dce917629c98c3a185d314e2f9860e7367
+initial_.lake=false
+source_files=12
+LEAN_PATH=<unset>
+LEAN_SYSROOT=<unset>
+LAKE_NO_CACHE=1
+XDG_CACHE_HOME=<local path or invocation omitted>
+ELAN_HOME=<local path or invocation omitted>

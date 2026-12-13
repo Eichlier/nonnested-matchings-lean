@@ -1,0 +1,22 @@
+def Problem16.IsMaximumSize : {n : Nat} → (OrderedGraph n → Prop) → Nat → Prop :=
+fun {n} P m => (∃ G, P G ∧ edgeCount G = m) ∧ ∀ (G : OrderedGraph n), P G → edgeCount G ≤ m
+theorem Problem16.maxima_of_capoyleasPach : ∀ {n : Nat},
+  6 ≤ n → IsMaximumSize AvoidStrong (2 * n) ∧ IsMaximumSize AvoidWeak (2 * n) :=
+fun {n} hn =>
+  ⟨strong_maximum_of_longBound (fun {n} => longBound3) hn, weak_maximum_of_longBound (fun {n} => longBound3) hn⟩
+theorem Problem16.capoyleasPach3 : CapoyleasPach3 :=
+fun {n} hn G free =>
+  CP.Split.crossing_bound_by_split (Decidable.byContradiction fun a => capoyleasPach3._proof_1 hn a) G free
+theorem Problem16.longBound3 : LongBound3 :=
+fun {n} => longBound_of_capoyleasPach fun {n} => capoyleasPach3
+@strongAttains : ∀ {n : Nat}, 6 ≤ n → ∃ G, AvoidStrong G ∧ edgeCount G = 2 * n
+@strongBounds : ∀ {n : Nat}, 6 ≤ n → ∀ (G : OrderedGraph n), AvoidStrong G → edgeCount G ≤ 2 * n
+@weakAttains : ∀ {n : Nat}, 6 ≤ n → ∃ G, AvoidWeak G ∧ edgeCount G = 2 * n
+@weakBounds : ∀ {n : Nat}, 6 ≤ n → ∀ (G : OrderedGraph n), AvoidWeak G → edgeCount G ≤ 2 * n
+'Problem16.maxima_of_capoyleasPach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentPhaseFive.strongAttains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentPhaseFive.strongBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentPhaseFive.weakAttains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentPhaseFive.weakBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem16.capoyleasPach3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem16.longBound3' depends on axioms: [propext, Classical.choice, Quot.sound]

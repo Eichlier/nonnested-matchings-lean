@@ -1,0 +1,55 @@
+\section{The long-edge bound}\label{sec:5}
+
+We prove the three-crossing case of the Capoyleas--Pach upper bound \cite{CP}. Place the ordered vertices around a circle in their linear order. Two chords cross properly when their endpoints alternate. Three pairwise crossing chords, sorted by their left endpoints, have pattern $M_5$. Each open circular arc between the ends of any one of these chords contains an endpoint of each of the other two.
+
+\begin{lemma}[count at a cut]\label{stmt:5.1}
+Fix a present chord $ab$ in a graph avoiding $M_5$. In circular order write $a,P,b,Q$, listing the vertices of each open arc in forward order. Let $X$ be the set of edges joining $P$ to $Q$, and let $r_P,r_Q$ be the numbers of vertices on the respective arcs incident with $X$. If $X\ne\varnothing$, then $|X|+1\le r_P+r_Q$.
+\end{lemma}
+
+\begin{proof} Record an edge of $X$ by its row in $P$ and its column in $Q$. Entries $(i,j),(i',j')$ with $i<i'$ and $j<j'$ would give two chords crossing each other and $ab$. Process the occupied rows in order. If a row reused two previously occupied columns $j<j'$, an earlier entry in column $j$ and the current entry in column $j'$ would give the prohibited pair. Each occupied row after the first therefore accounts for at most one reused column. There are $r_Q$ first uses and at most $r_P-1$ reuses, which proves the inequality. \end{proof}
+
+\begin{proposition}[three-crossing upper bound]\label{stmt:5.2}
+If $n\ge5$ and $G$ avoids $M_5$, then $e(G)\le4n-10$.
+\end{proposition}
+
+\begin{proof} We use strong induction on $n$. At $n=5$, a simple graph has at most $\binom52=10=4n-10$ edges. For the induction step number the vertices $0,\ldots,n-1$ and assume $n\ge6$. A chord $0b$ is deep if each of its two open arcs contains at least two vertices, equivalently $3\le b\le n-3$.
+
+If no deep chord from 0 is present, the neighbors of 0 are among $1,2,n-2,n-1$. Only $2,n-2,n-1$ can be common neighbors of 0 and 1. By Lemma~\ref{stmt:4.2}, merging 0 and 1 costs at most four edges, including a possible edge 01, and preserves avoidance of $M_5$. Since $n-1\ge5$, induction gives $e(G)\le4(n-1)-10+4=4n-10$.
+
+Now take a present deep chord $ab$ with $a=0$. Write the circular order as $a,P,b,Q$, and put $m_P=|P|$, $m_Q=|Q|$. Thus $m_P,m_Q\ge2$ and $m_P+m_Q=n-2$. Form $F$ by adjoining $(1,n-1)$ if it is missing. The open arc from $n-1$ to $1$ contains only 0, so this chord cannot belong to $M_5$. Hence $F$ still avoids $M_5$. Define $X,r_P,r_Q$ as in Lemma~\ref{stmt:5.1} for the graph $F$. The chord $(1,n-1)$ belongs to $X$ because $1\in P$ and $n-1\in Q$, so the layer is nonempty. It suffices to bound $e(F)$.
+
+\textbf{The two children and their lifts.} In $F_P$, retain the ordered vertices $a,P,b$ with all edges of $F$ among them. Replace $Q$ by a marker after $b$ and join it to $a$, to $b$, and to the vertices of $P$ incident with $X$. In $F_Q$, retain $a,b,Q$ with all their edges, place a marker between $a$ and $b$ in place of $P$, and join it to $a$, to $b$, and to the vertices of $Q$ incident with $X$.
+
+In either child a marker-to-cut-end edge has an empty open arc on one side, so it belongs to no $M_5$. An occurrence avoiding the marker would already lie in $F$. Consider an occurrence using the marker. Its six vertices are distinct, so exactly one selected edge meets the marker. In $F_P$ this edge must join it to an active vertex $x\in P$. Take $y\in Q$ with $xy\in X$. Every vertex of $Q$ follows all retained vertices in the linear order, so $y$ has the marker's position relative to the five other selected endpoints. In $F_Q$ the marker edge instead goes to some active $y\in Q$. Choose $x\in P$ with $xy\in X$. Here $a<x<b$ and all vertices of $Q$ follow $b$, so $x$ occupies the marker's position among the selected endpoints. In both cases the replacement gives a true edge of $F$, the other two edges are retained edges, and their six endpoints realize $M_5$ in $F$. This contradiction proves that both children avoid $M_5$.
+
+\textbf{Edge counts.} Let $A_P$ count the edges of $F$ with both ends in $\{a,b\}\cup P$, excluding $ab$, and define $A_Q$ using $Q$ in the same way. The cut, the two retained edge sets, and the cross-arc edges partition $E(F)$. Each child counts the cut, its retained edges, one marker edge per active vertex on its side, and two marker-to-cut-end edges. Thus
+\[
+\begin{aligned}
+e(F)&=1+A_P+A_Q+|X|,\\
+e(F_P)&=1+A_P+r_P+2,\\
+e(F_Q)&=1+A_Q+r_Q+2.
+\end{aligned}
+\]
+Subtracting the parent count from the sum of the child counts gives
+\[
+\begin{aligned}
+e(F_P)+e(F_Q)-e(F)
+ &= (2+A_P+A_Q+r_P+r_Q+4)-(1+A_P+A_Q+|X|)\\
+ &= 5+r_P+r_Q-|X|\ \ge\ 6,
+\end{aligned}
+\]
+where the last inequality uses $X\ne\varnothing$ and Lemma~\ref{stmt:5.1}. For example, on six vertices with only the cut $(0,3)$, splitting before adjoining $(1,5)$ would give two children with three edges each, a gain of five. After adjoining $(1,5)$ the parent has two edges, each child has four, and the gain is six.
+
+The child orders $m_P+3$ and $m_Q+3$ both lie in $[5,n-1]$ and sum to $n+4$. The smallest deep cut has $m_P=m_Q=2$ and two five-vertex children. Applying induction to each child yields
+\[
+e(G)\le e(F)\le 4(m_P+3)-10+4(m_Q+3)-10-6=4n-10.
+\]
+This completes the induction. \end{proof}
+
+\begin{corollary}[linear long edges]\label{stmt:5.3}
+For $n\ge6$, every graph avoiding $M_5$ satisfies $L\le2n-7$.
+\end{corollary}
+
+\begin{proof} Fill every missing edge of linear length one or two. Every edge in an $M_5$ spans at least two of its other endpoints in the linear order, so none of the added edges can create an $M_5$. The filled graph has the original $L$ long edges and exactly $(n-1)+(n-2)=2n-3$ short edges. Proposition~\ref{stmt:5.2} gives $L+(2n-3)\le4n-10$, as required. \end{proof}
+
+This recovers \cite[Corollary 2.7]{BFT} at matching size three. The parameter in \cite{CP} is two when three pairwise crossing chords are forbidden. Proposition~\ref{stmt:5.2} uses the two-subpolygon and rank count of \cite[\S{}2, Claims 2--4]{CP} in the case of a single nonempty layer. The released proof fixes a root, inserts the chord $(1,n-1)$ at a deep cut, and merges the first two vertices when no such cut exists.

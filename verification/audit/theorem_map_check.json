@@ -1,0 +1,4001 @@
+{
+  "handwritten": 193,
+  "reachable": 169,
+  "kernel_reachable": 2331,
+  "differences": [],
+  "declarations": {
+    "Edge": {
+      "full": "Problem16.Edge",
+      "module": "Problem16.Definitions",
+      "line": 6,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong",
+        "Problem16.OrderedGraph",
+        "Problem16.Edge"
+      ]
+    },
+    "OrderedGraph": {
+      "full": "Problem16.OrderedGraph",
+      "module": "Problem16.Definitions",
+      "line": 12,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong",
+        "Problem16.OrderedGraph"
+      ]
+    },
+    "Edge.length": {
+      "full": "Problem16.Edge.length",
+      "module": "Problem16.Definitions",
+      "line": 18,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fillShort",
+        "Problem16.Edge.IsShort",
+        "Problem16.Edge.length"
+      ]
+    },
+    "Edge.IsShort": {
+      "full": "Problem16.Edge.IsShort",
+      "module": "Problem16.Definitions",
+      "line": 20,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Edge.length"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fillShort",
+        "Problem16.Edge.IsShort"
+      ]
+    },
+    "Edge.IsLong": {
+      "full": "Problem16.Edge.IsLong",
+      "module": "Problem16.Definitions",
+      "line": 22,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "Edge",
+        "Edge.length"
+      ]
+    },
+    "Edge.isLong_iff_not_isShort": {
+      "full": "Problem16.Edge.isLong_iff_not_isShort",
+      "module": "Problem16.Definitions",
+      "line": 25,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "Edge",
+        "Edge.IsLong",
+        "Edge.IsShort"
+      ]
+    },
+    "Forward": {
+      "full": "Problem16.Forward",
+      "module": "Problem16.Definitions",
+      "line": 35,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong",
+        "Problem16.Realizes",
+        "Problem16.Forward"
+      ]
+    },
+    "Adj": {
+      "full": "Problem16.Adj",
+      "module": "Problem16.Definitions",
+      "line": 38,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.Adj"
+      ]
+    },
+    "positions": {
+      "full": "Problem16.positions",
+      "module": "Problem16.Definitions",
+      "line": 41,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_lengthCount",
+        "Problem16.positions"
+      ]
+    },
+    "lengthCount": {
+      "full": "Problem16.lengthCount",
+      "module": "Problem16.Definitions",
+      "line": 45,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "positions"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.lengthCount"
+      ]
+    },
+    "shortCount": {
+      "full": "Problem16.shortCount",
+      "module": "Problem16.Definitions",
+      "line": 48,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "OrderedGraph",
+        "lengthCount"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.shortCount"
+      ]
+    },
+    "forward_bounds": {
+      "full": "Problem16.forward_bounds",
+      "module": "Problem16.Definitions",
+      "line": 50,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_lengthCount",
+        "Problem16.forward_bounds"
+      ]
+    },
+    "mem_positions": {
+      "full": "Problem16.mem_positions",
+      "module": "Problem16.Definitions",
+      "line": 55,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "positions"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.CP.count_at_most_three",
+        "Problem16.ordered_sample",
+        "Problem16.mem_positions"
+      ]
+    },
+    "positions_sorted": {
+      "full": "Problem16.positions_sorted",
+      "module": "Problem16.Definitions",
+      "line": 60,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "positions"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.CP.count_at_most_three",
+        "Problem16.ordered_sample",
+        "Problem16.positions_sorted"
+      ]
+    },
+    "forward_iff_edge": {
+      "full": "Problem16.forward_iff_edge",
+      "module": "Problem16.Definitions",
+      "line": 65,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "Problem16.forward_iff_edge"
+      ]
+    },
+    "mem_length_positions_iff": {
+      "full": "Problem16.mem_length_positions_iff",
+      "module": "Problem16.Definitions",
+      "line": 80,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "mem_positions",
+        "Edge.length",
+        "positions",
+        "OrderedGraph",
+        "Forward",
+        "Edge"
+      ]
+    },
+    "Shape": {
+      "full": "Problem16.Shape",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 6,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong",
+        "Problem16.Realizes",
+        "Problem16.Shape"
+      ]
+    },
+    "Separated": {
+      "full": "Problem16.Separated",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 8,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.lower_avoids_weak",
+        "Problem16.weakShape_iff_patterns",
+        "Problem16.Separated"
+      ]
+    },
+    "Crosses": {
+      "full": "Problem16.Crosses",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 9,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong",
+        "Problem16.StrongShape",
+        "Problem16.Crosses"
+      ]
+    },
+    "Nests": {
+      "full": "Problem16.Nests",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 10,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidWeak",
+        "Problem16.WeakShape",
+        "Problem16.Nests"
+      ]
+    },
+    "Independent": {
+      "full": "Problem16.Independent",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 12,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses",
+        "Nests",
+        "Separated"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidWeak",
+        "Problem16.WeakShape",
+        "Problem16.Matching3",
+        "Problem16.Independent"
+      ]
+    },
+    "Matching3": {
+      "full": "Problem16.Matching3",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 16,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Independent",
+        "Shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidWeak",
+        "Problem16.WeakShape",
+        "Problem16.Matching3"
+      ]
+    },
+    "WeakShape": {
+      "full": "Problem16.WeakShape",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 19,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Matching3",
+        "Nests",
+        "Shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidWeak",
+        "Problem16.WeakShape"
+      ]
+    },
+    "StrongShape": {
+      "full": "Problem16.StrongShape",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 23,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses",
+        "Shape",
+        "WeakShape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong",
+        "Problem16.StrongShape"
+      ]
+    },
+    "Pattern": {
+      "full": "Problem16.Pattern",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 27,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.LongBound3",
+        "Problem16.Occurs",
+        "Problem16.Pattern"
+      ]
+    },
+    "increasingSix": {
+      "full": "Problem16.increasingSix",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 31,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.lower_avoids_weak",
+        "Problem16.Pattern.shape",
+        "Problem16.increasingSix"
+      ]
+    },
+    "Pattern.shape": {
+      "full": "Problem16.Pattern.shape",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 33,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Pattern",
+        "Shape",
+        "increasingSix"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.lower_avoids_weak",
+        "Problem16.Pattern.shape"
+      ]
+    },
+    "Realizes": {
+      "full": "Problem16.Realizes",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 43,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "Shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong",
+        "Problem16.Realizes"
+      ]
+    },
+    "Occurs": {
+      "full": "Problem16.Occurs",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 46,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "OrderedGraph",
+        "Pattern",
+        "Realizes",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.LongBound3",
+        "Problem16.Occurs"
+      ]
+    },
+    "AvoidWeak": {
+      "full": "Problem16.AvoidWeak",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 47,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "OrderedGraph",
+        "Realizes",
+        "WeakShape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidWeak"
+      ]
+    },
+    "AvoidStrong": {
+      "full": "Problem16.AvoidStrong",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 48,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "OrderedGraph",
+        "Realizes",
+        "StrongShape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.AvoidStrong"
+      ]
+    },
+    "independent_nonnested": {
+      "full": "Problem16.independent_nonnested",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 50,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses",
+        "Independent",
+        "Nests",
+        "Separated"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.lower_avoids_weak",
+        "Problem16.weakShape_iff_patterns",
+        "Problem16.independent_nonnested"
+      ]
+    },
+    "weakShape_iff_patterns": {
+      "full": "Problem16.weakShape_iff_patterns",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 55,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses",
+        "Independent",
+        "Matching3",
+        "Nests",
+        "Separated",
+        "WeakShape",
+        "independent_nonnested",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.lower_avoids_weak",
+        "Problem16.weakShape_iff_patterns"
+      ]
+    },
+    "strongShape_iff_patterns": {
+      "full": "Problem16.strongShape_iff_patterns",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 73,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses",
+        "StrongShape",
+        "WeakShape",
+        "weakShape_iff_patterns",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_avoids_strong",
+        "Problem16.avoidWeak_implies_avoidStrong",
+        "Problem16.avoidStrong_iff",
+        "Problem16.avoidStrong_iff._proof_3",
+        "Problem16.strongShape_iff_patterns"
+      ]
+    },
+    "avoidStrong_iff": {
+      "full": "Problem16.avoidStrong_iff",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 94,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "StrongShape",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_avoids_strong",
+        "Problem16.avoidWeak_implies_avoidStrong",
+        "Problem16.avoidStrong_iff"
+      ]
+    },
+    "avoidWeak_iff": {
+      "full": "Problem16.avoidWeak_iff",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 99,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidWeak",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "WeakShape",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_avoids_strong",
+        "Problem16.avoidWeak_implies_avoidStrong",
+        "Problem16.avoidWeak_iff"
+      ]
+    },
+    "avoidWeak_implies_avoidStrong": {
+      "full": "Problem16.avoidWeak_implies_avoidStrong",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 105,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "AvoidWeak",
+        "Occurs",
+        "OrderedGraph",
+        "avoidStrong_iff",
+        "avoidWeak_iff"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_avoids_strong",
+        "Problem16.avoidWeak_implies_avoidStrong"
+      ]
+    },
+    "M4_weak_only": {
+      "full": "Problem16.M4_weak_only",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 109,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "weakShape_iff_patterns",
+        "strongShape_iff_patterns",
+        "Pattern",
+        "WeakShape",
+        "StrongShape",
+        "Pattern.shape",
+        "increasingSix"
+      ]
+    },
+    "independent_iff_endpoints": {
+      "full": "Problem16.independent_iff_endpoints",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 117,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "Independent",
+        "Separated",
+        "Crosses",
+        "Nests"
+      ]
+    },
+    "matching3_iff_six_distinct": {
+      "full": "Problem16.matching3_iff_six_distinct",
+      "module": "Problem16.ForbiddenPatterns",
+      "line": 122,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "independent_iff_endpoints",
+        "Matching3"
+      ]
+    },
+    "edge_length_cases": {
+      "full": "Problem16.edge_length_cases",
+      "module": "Problem16.BasicLemmas",
+      "line": 7,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "Edge.isLong_iff_not_isShort",
+        "Edge",
+        "Edge.IsLong"
+      ]
+    },
+    "ordered_sample": {
+      "full": "Problem16.ordered_sample",
+      "module": "Problem16.BasicLemmas",
+      "line": 15,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "mem_positions",
+        "positions",
+        "positions_sorted"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.CP.count_at_most_three",
+        "Problem16.ordered_sample"
+      ]
+    },
+    "rejectM1": {
+      "full": "Problem16.rejectM1",
+      "module": "Problem16.BasicLemmas",
+      "line": 23,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "avoidStrong_iff",
+        "forward_bounds",
+        "increasingSix",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.strong_short_bounds",
+        "Problem16.two_step_count_le_four",
+        "Problem16.rejectM1"
+      ]
+    },
+    "rejectM2": {
+      "full": "Problem16.rejectM2",
+      "module": "Problem16.BasicLemmas",
+      "line": 36,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "avoidStrong_iff",
+        "forward_bounds",
+        "increasingSix",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.strong_short_bounds",
+        "Problem16.two_step_count_le_four",
+        "Problem16.rejectM2"
+      ]
+    },
+    "rejectM3": {
+      "full": "Problem16.rejectM3",
+      "module": "Problem16.BasicLemmas",
+      "line": 49,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "avoidStrong_iff",
+        "forward_bounds",
+        "increasingSix",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.strong_short_bounds",
+        "Problem16.two_step_count_le_four",
+        "Problem16.rejectM3"
+      ]
+    },
+    "unit_count_le_four": {
+      "full": "Problem16.unit_count_le_four",
+      "module": "Problem16.BasicLemmas",
+      "line": 62,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "OrderedGraph",
+        "lengthCount",
+        "ordered_sample",
+        "rejectM1"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.strong_short_bounds",
+        "Problem16.unit_count_le_four"
+      ]
+    },
+    "two_step_count_le_four": {
+      "full": "Problem16.two_step_count_le_four",
+      "module": "Problem16.BasicLemmas",
+      "line": 73,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "OrderedGraph",
+        "lengthCount",
+        "ordered_sample",
+        "rejectM1",
+        "rejectM2",
+        "rejectM3"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.strong_short_bounds",
+        "Problem16.two_step_count_le_four"
+      ]
+    },
+    "strong_short_bounds": {
+      "full": "Problem16.strong_short_bounds",
+      "module": "Problem16.BasicLemmas",
+      "line": 87,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "OrderedGraph",
+        "lengthCount",
+        "shortCount",
+        "two_step_count_le_four",
+        "unit_count_le_four"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.strong_short_bounds"
+      ]
+    },
+    "weak_short_bounds": {
+      "full": "Problem16.weak_short_bounds",
+      "module": "Problem16.BasicLemmas",
+      "line": 93,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "strong_short_bounds",
+        "avoidWeak_implies_avoidStrong",
+        "AvoidWeak",
+        "lengthCount",
+        "shortCount"
+      ]
+    },
+    "four_units_pair_up": {
+      "full": "Problem16.four_units_pair_up",
+      "module": "Problem16.BasicLemmas",
+      "line": 98,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "OrderedGraph",
+        "lengthCount",
+        "mem_positions",
+        "positions",
+        "positions_sorted",
+        "rejectM1"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.gap_of_many_short",
+        "Problem16.four_units_pair_up"
+      ]
+    },
+    "FourRun": {
+      "full": "Problem16.FourRun",
+      "module": "Problem16.BasicLemmas",
+      "line": 125,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.gap_of_many_short",
+        "Problem16.FourRun"
+      ]
+    },
+    "two_step_window": {
+      "full": "Problem16.two_step_window",
+      "module": "Problem16.BasicLemmas",
+      "line": 128,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "FourRun",
+        "OrderedGraph",
+        "rejectM1"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.gap_of_many_short",
+        "Problem16.four_run_short_le_seven",
+        "Problem16.four_run_two_step_le_three",
+        "Problem16.two_step_window"
+      ]
+    },
+    "four_run_two_step_le_three": {
+      "full": "Problem16.four_run_two_step_le_three",
+      "module": "Problem16.BasicLemmas",
+      "line": 140,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "FourRun",
+        "OrderedGraph",
+        "lengthCount",
+        "ordered_sample",
+        "rejectM2",
+        "rejectM3",
+        "two_step_window"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.gap_of_many_short",
+        "Problem16.four_run_short_le_seven",
+        "Problem16.four_run_two_step_le_three"
+      ]
+    },
+    "four_run_short_le_seven": {
+      "full": "Problem16.four_run_short_le_seven",
+      "module": "Problem16.BasicLemmas",
+      "line": 154,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "FourRun",
+        "OrderedGraph",
+        "four_run_two_step_le_three",
+        "lengthCount",
+        "shortCount",
+        "unit_count_le_four"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.gap_of_many_short",
+        "Problem16.four_run_short_le_seven"
+      ]
+    },
+    "forward_of_adj_lt": {
+      "full": "Problem16.forward_of_adj_lt",
+      "module": "Problem16.BasicLemmas",
+      "line": 157,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Forward",
+        "OrderedGraph",
+        "forward_bounds"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.forward_of_adj_lt"
+      ]
+    },
+    "MergeGap": {
+      "full": "Problem16.MergeGap",
+      "module": "Problem16.BasicLemmas",
+      "line": 163,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.MergeGap"
+      ]
+    },
+    "middle_independent": {
+      "full": "Problem16.middle_independent",
+      "module": "Problem16.BasicLemmas",
+      "line": 172,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "Forward",
+        "MergeGap",
+        "OrderedGraph",
+        "rejectM1"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.merge_local_strong",
+        "Problem16.middle_independent"
+      ]
+    },
+    "Common": {
+      "full": "Problem16.Common",
+      "module": "Problem16.BasicLemmas",
+      "line": 178,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.Common"
+      ]
+    },
+    "commonCount": {
+      "full": "Problem16.commonCount",
+      "module": "Problem16.BasicLemmas",
+      "line": 180,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Common",
+        "OrderedGraph",
+        "positions"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.commonCount"
+      ]
+    },
+    "common_neighbor_outside": {
+      "full": "Problem16.common_neighbor_outside",
+      "module": "Problem16.BasicLemmas",
+      "line": 183,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "Common",
+        "MergeGap",
+        "OrderedGraph",
+        "middle_independent"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.merge_local_strong",
+        "Problem16.common_neighbor_outside"
+      ]
+    },
+    "at_most_one_left": {
+      "full": "Problem16.at_most_one_left",
+      "module": "Problem16.BasicLemmas",
+      "line": 193,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "Common",
+        "Forward",
+        "MergeGap",
+        "OrderedGraph",
+        "forward_of_adj_lt",
+        "rejectM3"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.merge_local_strong",
+        "Problem16.at_most_one_left"
+      ]
+    },
+    "at_most_one_right": {
+      "full": "Problem16.at_most_one_right",
+      "module": "Problem16.BasicLemmas",
+      "line": 200,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "Common",
+        "Forward",
+        "MergeGap",
+        "OrderedGraph",
+        "forward_of_adj_lt",
+        "rejectM2"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.merge_local_strong",
+        "Problem16.at_most_one_right"
+      ]
+    },
+    "merge_local_strong": {
+      "full": "Problem16.merge_local_strong",
+      "module": "Problem16.BasicLemmas",
+      "line": 208,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "Common",
+        "MergeGap",
+        "OrderedGraph",
+        "at_most_one_left",
+        "at_most_one_right",
+        "commonCount",
+        "common_neighbor_outside",
+        "middle_independent",
+        "ordered_sample"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.merge_local_strong"
+      ]
+    },
+    "merge_local_weak": {
+      "full": "Problem16.merge_local_weak",
+      "module": "Problem16.BasicLemmas",
+      "line": 219,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "merge_local_strong",
+        "avoidWeak_implies_avoidStrong",
+        "AvoidWeak",
+        "MergeGap",
+        "Adj",
+        "commonCount"
+      ]
+    },
+    "gap_of_many_short": {
+      "full": "Problem16.gap_of_many_short",
+      "module": "Problem16.BasicLemmas",
+      "line": 224,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Forward",
+        "FourRun",
+        "MergeGap",
+        "OrderedGraph",
+        "four_run_short_le_seven",
+        "four_units_pair_up",
+        "lengthCount",
+        "mem_positions",
+        "positions",
+        "shortCount",
+        "strong_short_bounds"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short",
+        "Problem16.gap_of_many_short"
+      ]
+    },
+    "strong_merge_pair_of_many_short": {
+      "full": "Problem16.strong_merge_pair_of_many_short",
+      "module": "Problem16.BasicLemmas",
+      "line": 242,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "MergeGap",
+        "OrderedGraph",
+        "commonCount",
+        "forward_bounds",
+        "gap_of_many_short",
+        "merge_local_strong",
+        "shortCount"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal",
+        "Problem16.strong_merge_pair_of_many_short"
+      ]
+    },
+    "weak_merge_pair_of_many_short": {
+      "full": "Problem16.weak_merge_pair_of_many_short",
+      "module": "Problem16.BasicLemmas",
+      "line": 249,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "strong_merge_pair_of_many_short",
+        "avoidWeak_implies_avoidStrong",
+        "AvoidWeak",
+        "shortCount",
+        "Adj",
+        "commonCount"
+      ]
+    },
+    "collapseIndex": {
+      "full": "Problem16.collapseIndex",
+      "module": "Problem16.BasicLemmas",
+      "line": 254,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.mergeAdjacent",
+        "Problem16.collapseIndex"
+      ]
+    },
+    "lt_of_collapse_lt": {
+      "full": "Problem16.lt_of_collapse_lt",
+      "module": "Problem16.BasicLemmas",
+      "line": 256,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "collapseIndex"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.pattern_lifts",
+        "Problem16.lt_of_collapse_lt"
+      ]
+    },
+    "mergeAdjacent": {
+      "full": "Problem16.mergeAdjacent",
+      "module": "Problem16.BasicLemmas",
+      "line": 261,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "OrderedGraph",
+        "collapseIndex"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.mergeAdjacent"
+      ]
+    },
+    "pattern_lifts": {
+      "full": "Problem16.pattern_lifts",
+      "module": "Problem16.BasicLemmas",
+      "line": 265,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "Pattern",
+        "collapseIndex",
+        "lt_of_collapse_lt",
+        "mergeAdjacent",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.pattern_lifts"
+      ]
+    },
+    "merge_preserves_strong": {
+      "full": "Problem16.merge_preserves_strong",
+      "module": "Problem16.BasicLemmas",
+      "line": 280,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "Occurs",
+        "OrderedGraph",
+        "avoidStrong_iff",
+        "mergeAdjacent",
+        "pattern_lifts"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "Problem16.merge_preserves_strong"
+      ]
+    },
+    "merge_preserves_weak": {
+      "full": "Problem16.merge_preserves_weak",
+      "module": "Problem16.BasicLemmas",
+      "line": 286,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidWeak",
+        "Occurs",
+        "OrderedGraph",
+        "avoidWeak_iff",
+        "mergeAdjacent",
+        "pattern_lifts"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.weak_upper_of_longBound",
+        "Problem16.merge_preserves_weak"
+      ]
+    },
+    "adj_merge_iff": {
+      "full": "Problem16.adj_merge_iff",
+      "module": "Problem16.BasicLemmas",
+      "line": 293,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Edge",
+        "Forward",
+        "OrderedGraph",
+        "collapseIndex",
+        "forward_of_adj_lt",
+        "lt_of_collapse_lt",
+        "mergeAdjacent"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.local_incidence_loss",
+        "Problem16.merged_neighbors_union",
+        "Problem16.adj_merge_iff"
+      ]
+    },
+    "collapse_fiber": {
+      "full": "Problem16.collapse_fiber",
+      "module": "Problem16.BasicLemmas",
+      "line": 311,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "collapseIndex"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.outside_forward",
+        "Problem16.collapse_fiber"
+      ]
+    },
+    "merged_neighbors_union": {
+      "full": "Problem16.merged_neighbors_union",
+      "module": "Problem16.BasicLemmas",
+      "line": 317,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "OrderedGraph",
+        "adj_merge_iff",
+        "collapseIndex",
+        "collapse_fiber",
+        "mergeAdjacent"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.local_incidence_loss",
+        "Problem16.merged_neighbors_union"
+      ]
+    },
+    "indicator": {
+      "full": "Problem16.indicator",
+      "module": "Problem16.BasicLemmas",
+      "line": 339,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.indicator"
+      ]
+    },
+    "local_incidence_loss": {
+      "full": "Problem16.local_incidence_loss",
+      "module": "Problem16.BasicLemmas",
+      "line": 344,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Common",
+        "OrderedGraph",
+        "collapseIndex",
+        "indicator",
+        "mergeAdjacent",
+        "merged_neighbors_union"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.local_incidence_loss"
+      ]
+    },
+    "sumBelow": {
+      "full": "Problem16.sumBelow",
+      "module": "Problem16.GlobalCounting",
+      "line": 6,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.sumBelow"
+      ]
+    },
+    "sum_congr": {
+      "full": "Problem16.sum_congr",
+      "module": "Problem16.GlobalCounting",
+      "line": 10,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.sum_congr"
+      ]
+    },
+    "sum_add": {
+      "full": "Problem16.sum_add",
+      "module": "Problem16.GlobalCounting",
+      "line": 18,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.short_add_long",
+        "Problem16.pairSum_add",
+        "Problem16.sum_add"
+      ]
+    },
+    "sum_zero": {
+      "full": "Problem16.sum_zero",
+      "module": "Problem16.GlobalCounting",
+      "line": 24,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.rank_layer_count",
+        "Problem16.sum_zero"
+      ]
+    },
+    "positions_size": {
+      "full": "Problem16.positions_size",
+      "module": "Problem16.GlobalCounting",
+      "line": 27,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "indicator",
+        "positions",
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_lengthCount",
+        "Problem16.positions_size"
+      ]
+    },
+    "skipPos": {
+      "full": "Problem16.skipPos",
+      "module": "Problem16.GlobalCounting",
+      "line": 38,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.matrix_append",
+        "Problem16.skipPos"
+      ]
+    },
+    "sum_delete": {
+      "full": "Problem16.sum_delete",
+      "module": "Problem16.GlobalCounting",
+      "line": 40,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "skipPos",
+        "sumBelow",
+        "sum_congr"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.matrix_append",
+        "Problem16.matrix_delete",
+        "Problem16.sum_delete"
+      ]
+    },
+    "matrixCount": {
+      "full": "Problem16.matrixCount",
+      "module": "Problem16.GlobalCounting",
+      "line": 62,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "indicator",
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.IsMaximumSize",
+        "Problem16.edgeCount",
+        "Problem16.matrixCount"
+      ]
+    },
+    "edgeCount": {
+      "full": "Problem16.edgeCount",
+      "module": "Problem16.GlobalCounting",
+      "line": 65,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "OrderedGraph",
+        "matrixCount"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.IsMaximumSize",
+        "Problem16.edgeCount"
+      ]
+    },
+    "adj_self_false": {
+      "full": "Problem16.adj_self_false",
+      "module": "Problem16.GlobalCounting",
+      "line": 67,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Forward",
+        "OrderedGraph",
+        "forward_bounds"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.adj_self_false"
+      ]
+    },
+    "orientations": {
+      "full": "Problem16.orientations",
+      "module": "Problem16.GlobalCounting",
+      "line": 70,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Forward",
+        "OrderedGraph",
+        "forward_bounds",
+        "indicator"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.matrix_append",
+        "Problem16.matrix_delete",
+        "Problem16.orientations"
+      ]
+    },
+    "matrix_delete": {
+      "full": "Problem16.matrix_delete",
+      "module": "Problem16.GlobalCounting",
+      "line": 78,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Forward",
+        "OrderedGraph",
+        "forward_bounds",
+        "indicator",
+        "matrixCount",
+        "orientations",
+        "skipPos",
+        "sumBelow",
+        "sum_add",
+        "sum_congr",
+        "sum_delete"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.matrix_append",
+        "Problem16.matrix_delete"
+      ]
+    },
+    "outsidePos": {
+      "full": "Problem16.outsidePos",
+      "module": "Problem16.GlobalCounting",
+      "line": 96,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "skipPos"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.outsidePos"
+      ]
+    },
+    "outside_coordinates": {
+      "full": "Problem16.outside_coordinates",
+      "module": "Problem16.GlobalCounting",
+      "line": 98,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "collapseIndex",
+        "outsidePos",
+        "skipPos"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.outside_coordinates"
+      ]
+    },
+    "skip_order": {
+      "full": "Problem16.skip_order",
+      "module": "Problem16.GlobalCounting",
+      "line": 108,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "skipPos"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.outside_forward",
+        "Problem16.skip_order"
+      ]
+    },
+    "outside_forward": {
+      "full": "Problem16.outside_forward",
+      "module": "Problem16.GlobalCounting",
+      "line": 112,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "OrderedGraph",
+        "collapseIndex",
+        "collapse_fiber",
+        "forward_bounds",
+        "mergeAdjacent",
+        "outsidePos",
+        "outside_coordinates",
+        "skipPos",
+        "skip_order"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count",
+        "Problem16.outside_forward"
+      ]
+    },
+    "merge_edge_count": {
+      "full": "Problem16.merge_edge_count",
+      "module": "Problem16.GlobalCounting",
+      "line": 130,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Common",
+        "Forward",
+        "OrderedGraph",
+        "adj_self_false",
+        "collapseIndex",
+        "commonCount",
+        "edgeCount",
+        "indicator",
+        "local_incidence_loss",
+        "matrixCount",
+        "matrix_delete",
+        "mergeAdjacent",
+        "outsidePos",
+        "outside_coordinates",
+        "outside_forward",
+        "positions",
+        "positions_size",
+        "skipPos",
+        "sumBelow",
+        "sum_add",
+        "sum_congr",
+        "sum_delete"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.merge_edge_count"
+      ]
+    },
+    "merge_loss_le_two": {
+      "full": "Problem16.merge_loss_le_two",
+      "module": "Problem16.GlobalCounting",
+      "line": 183,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "OrderedGraph",
+        "commonCount",
+        "edgeCount",
+        "indicator",
+        "mergeAdjacent",
+        "merge_edge_count"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.merge_loss_le_two"
+      ]
+    },
+    "sum_mono": {
+      "full": "Problem16.sum_mono",
+      "module": "Problem16.GlobalCounting",
+      "line": 190,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.five_vertex_bound",
+        "Problem16.sum_mono"
+      ]
+    },
+    "five_vertex_bound": {
+      "full": "Problem16.five_vertex_bound",
+      "module": "Problem16.GlobalCounting",
+      "line": 196,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "edgeCount",
+        "forward_bounds",
+        "indicator",
+        "sumBelow",
+        "sum_mono"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.five_vertex_bound"
+      ]
+    },
+    "matrix_append": {
+      "full": "Problem16.matrix_append",
+      "module": "Problem16.GlobalCounting",
+      "line": 208,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Forward",
+        "OrderedGraph",
+        "indicator",
+        "matrixCount",
+        "matrix_delete",
+        "skipPos",
+        "sumBelow",
+        "sum_congr"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.matrix_append"
+      ]
+    },
+    "selected_merge_no_internal": {
+      "full": "Problem16.selected_merge_no_internal",
+      "module": "Problem16.GlobalCounting",
+      "line": 223,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "OrderedGraph",
+        "commonCount",
+        "edgeCount",
+        "indicator",
+        "mergeAdjacent",
+        "merge_edge_count",
+        "shortCount",
+        "strong_merge_pair_of_many_short"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.selected_merge_no_internal"
+      ]
+    },
+    "sum_threshold": {
+      "full": "Problem16.sum_threshold",
+      "module": "Problem16.GlobalCounting",
+      "line": 232,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "indicator",
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "Problem16.sum_threshold"
+      ]
+    },
+    "CP.alternates": {
+      "full": "Problem16.CP.alternates",
+      "module": "Problem16.CapoyleasPach",
+      "line": 8,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.incidence_antichain",
+        "Problem16.CP.cut_grid_antichain",
+        "Problem16.CP.alternates"
+      ]
+    },
+    "CP.alternates_iff_opposite_arcs": {
+      "full": "Problem16.CP.alternates_iff_opposite_arcs",
+      "module": "Problem16.CapoyleasPach",
+      "line": 10,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "CP.alternates",
+        "Crosses"
+      ]
+    },
+    "CP.m5_iff_three_crossings": {
+      "full": "Problem16.CP.m5_iff_three_crossings",
+      "module": "Problem16.CapoyleasPach",
+      "line": 17,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.alternates",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.incidence_antichain",
+        "Problem16.CP.cut_grid_antichain",
+        "Problem16.CP.crossers_incomparable",
+        "Problem16.CP.m5_iff_three_crossings"
+      ]
+    },
+    "CP.crossers_incomparable": {
+      "full": "Problem16.CP.crossers_incomparable",
+      "module": "Problem16.CapoyleasPach",
+      "line": 27,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "CP.alternates",
+        "CP.m5_iff_three_crossings",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.incidence_antichain",
+        "Problem16.CP.cut_grid_antichain",
+        "Problem16.CP.crossers_incomparable"
+      ]
+    },
+    "CP.exterior_unique": {
+      "full": "Problem16.CP.exterior_unique",
+      "module": "Problem16.CapoyleasPach",
+      "line": 57,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "forward_of_adj_lt",
+        "CP.crossers_incomparable",
+        "Occurs",
+        "Forward",
+        "Common",
+        "CP.alternates",
+        "Crosses"
+      ]
+    },
+    "CP.minimal_chord": {
+      "full": "Problem16.CP.minimal_chord",
+      "module": "Problem16.CapoyleasPach",
+      "line": 81,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "Forward"
+      ]
+    },
+    "CP.interior_candidates": {
+      "full": "Problem16.CP.interior_candidates",
+      "module": "Problem16.CapoyleasPach",
+      "line": 98,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "adj_self_false",
+        "forward_of_adj_lt",
+        "Forward",
+        "Common"
+      ]
+    },
+    "CP.count_at_most_three": {
+      "full": "Problem16.CP.count_at_most_three",
+      "module": "Problem16.CapoyleasPach",
+      "line": 110,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "ordered_sample",
+        "positions"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+        "Problem16.CP.count_at_most_three"
+      ]
+    },
+    "CP.light_pair": {
+      "full": "Problem16.CP.light_pair",
+      "module": "Problem16.CapoyleasPach",
+      "line": 125,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "CP.minimal_chord",
+        "forward_bounds",
+        "CP.count_at_most_three",
+        "CP.exterior_unique",
+        "CP.interior_candidates",
+        "forward_of_adj_lt",
+        "OrderedGraph",
+        "Occurs"
+      ]
+    },
+    "CP.crossing_bound": {
+      "full": "Problem16.CP.crossing_bound",
+      "module": "Problem16.CapoyleasPach",
+      "line": 157,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "five_vertex_bound",
+        "CP.light_pair",
+        "pattern_lifts",
+        "merge_edge_count",
+        "OrderedGraph",
+        "Occurs",
+        "edgeCount",
+        "mergeAdjacent"
+      ]
+    },
+    "CP.lineGap": {
+      "full": "Problem16.CP.lineGap",
+      "module": "Problem16.CapoyleasPach",
+      "line": 183,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": []
+    },
+    "CP.lineGap_factor": {
+      "full": "Problem16.CP.lineGap_factor",
+      "module": "Problem16.CapoyleasPach",
+      "line": 186,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "CP.lineGap"
+      ]
+    },
+    "CP.lineGap_sign": {
+      "full": "Problem16.CP.lineGap_sign",
+      "module": "Problem16.CapoyleasPach",
+      "line": 192,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "CP.lineGap_factor",
+        "CP.lineGap"
+      ]
+    },
+    "CP.straddles": {
+      "full": "Problem16.CP.straddles",
+      "module": "Problem16.CapoyleasPach",
+      "line": 212,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "CP.lineGap"
+      ]
+    },
+    "CP.parabola_crossing_iff": {
+      "full": "Problem16.CP.parabola_crossing_iff",
+      "module": "Problem16.CapoyleasPach",
+      "line": 215,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "CP.lineGap_sign",
+        "CP.straddles",
+        "CP.alternates",
+        "Crosses"
+      ]
+    },
+    "CP.cut_grid_antichain": {
+      "full": "Problem16.CP.cut_grid_antichain",
+      "module": "Problem16.CapoyleasPach",
+      "line": 224,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Crosses",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "CP.alternates",
+        "CP.crossers_incomparable"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.incidence_antichain",
+        "Problem16.CP.cut_grid_antichain"
+      ]
+    },
+    "CP.rank_layer_count": {
+      "full": "Problem16.CP.rank_layer_count",
+      "module": "Problem16.CapoyleasPach",
+      "line": 231,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "indicator",
+        "ordered_sample",
+        "positions",
+        "positions_size",
+        "sumBelow",
+        "sum_add",
+        "sum_congr",
+        "sum_zero"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.rank_layer_count"
+      ]
+    },
+    "CP.Split.Vertex": {
+      "full": "Problem16.CP.Split.Vertex",
+      "module": "Problem16.CapoyleasPach",
+      "line": 310,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "Problem16.CP.Split.Vertex"
+      ]
+    },
+    "CP.Split.label": {
+      "full": "Problem16.CP.Split.label",
+      "module": "Problem16.CapoyleasPach",
+      "line": 314,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Vertex"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "Problem16.CP.Split.label"
+      ]
+    },
+    "CP.Split.Diagram": {
+      "full": "Problem16.CP.Split.Diagram",
+      "module": "Problem16.CapoyleasPach",
+      "line": 317,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.Diagram"
+      ]
+    },
+    "CP.Split.Diagram.rel": {
+      "full": "Problem16.CP.Split.Diagram.rel",
+      "module": "Problem16.CapoyleasPach",
+      "line": 327,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram",
+        "CP.Split.Vertex"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "Problem16.CP.Split.Diagram.rel"
+      ]
+    },
+    "CP.Split.Diagram.graph": {
+      "full": "Problem16.CP.Split.Diagram.graph",
+      "module": "Problem16.CapoyleasPach",
+      "line": 338,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "OrderedGraph",
+        "CP.Split.Diagram",
+        "CP.Split.label",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.Diagram.graph"
+      ]
+    },
+    "CP.Split.label_a": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_a",
+      "module": "Problem16.CapoyleasPach",
+      "line": 341,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Vertex",
+        "CP.Split.label"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_a"
+      ]
+    },
+    "CP.Split.label_p": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_p",
+      "module": "Problem16.CapoyleasPach",
+      "line": 342,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Vertex",
+        "CP.Split.label"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_p"
+      ]
+    },
+    "CP.Split.label_b": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_b",
+      "module": "Problem16.CapoyleasPach",
+      "line": 344,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Vertex",
+        "CP.Split.label"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_b"
+      ]
+    },
+    "CP.Split.label_q": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_q",
+      "module": "Problem16.CapoyleasPach",
+      "line": 345,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Vertex",
+        "CP.Split.label"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.label_q"
+      ]
+    },
+    "CP.Split.coordinate_cases": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.coordinate_cases",
+      "module": "Problem16.CapoyleasPach",
+      "line": 348,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.coordinate_cases"
+      ]
+    },
+    "CP.Split.rel_ordered": {
+      "full": "Problem16.CP.Split.rel_ordered",
+      "module": "Problem16.CapoyleasPach",
+      "line": 357,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram",
+        "CP.Split.Vertex",
+        "CP.Split.label",
+        "CP.Split.coordinate_cases",
+        "CP.Split.label_a",
+        "CP.Split.label_b",
+        "CP.Split.label_p",
+        "CP.Split.label_q",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.left_lifts",
+        "Problem16.CP.Split.forward_diagram",
+        "Problem16.CP.Split.rel_ordered"
+      ]
+    },
+    "CP.Split.forward_diagram": {
+      "full": "Problem16.CP.Split.forward_diagram",
+      "module": "Problem16.CapoyleasPach",
+      "line": 362,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "CP.Split.Diagram",
+        "CP.Split.label",
+        "CP.Split.rel_ordered",
+        "CP.Split.Diagram.graph",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.left_lifts",
+        "Problem16.CP.Split.forward_diagram"
+      ]
+    },
+    "CP.Split.sum_interval": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_interval",
+      "module": "Problem16.CapoyleasPach",
+      "line": 371,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.count_diagram",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_blocks",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_interval"
+      ]
+    },
+    "CP.Split.sum_blocks": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_blocks",
+      "module": "Problem16.CapoyleasPach",
+      "line": 377,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow",
+        "sum_congr",
+        "CP.Split.Vertex",
+        "CP.Split.label",
+        "CP.Split.label_a",
+        "CP.Split.label_b",
+        "CP.Split.label_p",
+        "CP.Split.label_q",
+        "CP.Split.sum_interval"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.count_diagram",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.sum_blocks"
+      ]
+    },
+    "CP.Split.weight": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.weight",
+      "module": "Problem16.CapoyleasPach",
+      "line": 388,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "indicator",
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.weight"
+      ]
+    },
+    "CP.Split.rect": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rect",
+      "module": "Problem16.CapoyleasPach",
+      "line": 389,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow",
+        "CP.Split.weight"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rect"
+      ]
+    },
+    "CP.Split.leftSize": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.leftSize",
+      "module": "Problem16.CapoyleasPach",
+      "line": 392,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram",
+        "CP.Split.rect",
+        "CP.Split.weight"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.leftSize"
+      ]
+    },
+    "CP.Split.rightSize": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rightSize",
+      "module": "Problem16.CapoyleasPach",
+      "line": 395,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram",
+        "CP.Split.rect",
+        "CP.Split.weight"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.rightSize"
+      ]
+    },
+    "CP.Split.count_diagram": {
+      "full": "Problem16.CP.Split.count_diagram",
+      "module": "Problem16.CapoyleasPach",
+      "line": 398,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "edgeCount",
+        "indicator",
+        "sumBelow",
+        "sum_add",
+        "sum_congr",
+        "sum_zero",
+        "CP.Split.Diagram",
+        "CP.Split.Vertex",
+        "CP.Split.forward_diagram",
+        "CP.Split.label",
+        "CP.Split.leftSize",
+        "CP.Split.rect",
+        "CP.Split.rightSize",
+        "CP.Split.sum_blocks",
+        "CP.Split.weight",
+        "CP.Split.Diagram.graph",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.count_diagram"
+      ]
+    },
+    "CP.Split.activeRow": {
+      "full": "Problem16.CP.Split.activeRow",
+      "module": "Problem16.CapoyleasPach",
+      "line": 417,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.activeRow"
+      ]
+    },
+    "CP.Split.activeCol": {
+      "full": "Problem16.CP.Split.activeCol",
+      "module": "Problem16.CapoyleasPach",
+      "line": 418,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.rightChild",
+        "Problem16.CP.Split.activeCol"
+      ]
+    },
+    "CP.Split.leftChild": {
+      "full": "Problem16.CP.Split.leftChild",
+      "module": "Problem16.CapoyleasPach",
+      "line": 421,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram",
+        "CP.Split.activeRow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.leftChild"
+      ]
+    },
+    "CP.Split.rightChild": {
+      "full": "Problem16.CP.Split.rightChild",
+      "module": "Problem16.CapoyleasPach",
+      "line": 425,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CP.Split.Diagram",
+        "CP.Split.activeCol"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.rightChild"
+      ]
+    },
+    "CP.Split.left_count": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.left_count",
+      "module": "Problem16.CapoyleasPach",
+      "line": 429,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "edgeCount",
+        "indicator",
+        "sumBelow",
+        "CP.Split.Diagram",
+        "CP.Split.activeRow",
+        "CP.Split.count_diagram",
+        "CP.Split.leftChild",
+        "CP.Split.leftSize",
+        "CP.Split.rect",
+        "CP.Split.rightSize",
+        "CP.Split.weight",
+        "CP.Split.Diagram.graph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.left_count"
+      ]
+    },
+    "CP.Split.right_count": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.right_count",
+      "module": "Problem16.CapoyleasPach",
+      "line": 436,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "edgeCount",
+        "indicator",
+        "sumBelow",
+        "CP.Split.Diagram",
+        "CP.Split.activeCol",
+        "CP.Split.count_diagram",
+        "CP.Split.rightChild",
+        "CP.Split.leftSize",
+        "CP.Split.rect",
+        "CP.Split.rightSize",
+        "CP.Split.weight",
+        "CP.Split.Diagram.graph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.right_count"
+      ]
+    },
+    "CP.Split.incidence_antichain": {
+      "full": "Problem16.CP.Split.incidence_antichain",
+      "module": "Problem16.CapoyleasPach",
+      "line": 443,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "Occurs",
+        "CP.cut_grid_antichain",
+        "CP.Split.Diagram",
+        "CP.Split.Vertex",
+        "CP.Split.forward_diagram",
+        "CP.Split.label",
+        "CP.Split.label_a",
+        "CP.Split.label_b",
+        "CP.Split.label_p",
+        "CP.Split.label_q",
+        "CP.Split.Diagram.graph",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count",
+        "Problem16.CP.Split.incidence_antichain"
+      ]
+    },
+    "CP.Split.two_child_count": {
+      "full": "Problem16.CP.Split.two_child_count",
+      "module": "Problem16.CapoyleasPach",
+      "line": 455,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Occurs",
+        "edgeCount",
+        "indicator",
+        "sumBelow",
+        "sum_congr",
+        "CP.rank_layer_count",
+        "CP.Split.Diagram",
+        "CP.Split.activeCol",
+        "CP.Split.activeRow",
+        "CP.Split.count_diagram",
+        "CP.Split.incidence_antichain",
+        "CP.Split.leftChild",
+        "CP.Split.rightChild",
+        "CP.Split.leftSize",
+        "CP.Split.left_count",
+        "CP.Split.rect",
+        "CP.Split.rightSize",
+        "CP.Split.right_count",
+        "CP.Split.weight",
+        "CP.Split.Diagram.graph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.two_child_count"
+      ]
+    },
+    "CP.Split.lift_deep": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep",
+      "module": "Problem16.CapoyleasPach",
+      "line": 489,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "forward_bounds",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_safe",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.lift_deep"
+      ]
+    },
+    "CP.Split.left_lifts": {
+      "full": "Problem16.CP.Split.left_lifts",
+      "module": "Problem16.CapoyleasPach",
+      "line": 502,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "Occurs",
+        "forward_bounds",
+        "CP.Split.Diagram",
+        "CP.Split.Vertex",
+        "CP.Split.activeRow",
+        "CP.Split.forward_diagram",
+        "CP.Split.label",
+        "CP.Split.leftChild",
+        "CP.Split.coordinate_cases",
+        "CP.Split.label_a",
+        "CP.Split.label_b",
+        "CP.Split.label_p",
+        "CP.Split.label_q",
+        "CP.Split.lift_deep",
+        "CP.Split.Diagram.graph",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.left_lifts"
+      ]
+    },
+    "CP.Split.projectP": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.projectP",
+      "module": "Problem16.CapoyleasPach",
+      "line": 523,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.right_lifts",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.projectP"
+      ]
+    },
+    "CP.Split.right_lifts": {
+      "full": "Problem16.CP.Split.right_lifts",
+      "module": "Problem16.CapoyleasPach",
+      "line": 525,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "Occurs",
+        "forward_bounds",
+        "CP.Split.Diagram",
+        "CP.Split.Vertex",
+        "CP.Split.activeCol",
+        "CP.Split.forward_diagram",
+        "CP.Split.label",
+        "CP.Split.rightChild",
+        "CP.Split.coordinate_cases",
+        "CP.Split.label_a",
+        "CP.Split.label_b",
+        "CP.Split.label_p",
+        "CP.Split.label_q",
+        "CP.Split.lift_deep",
+        "CP.Split.projectP",
+        "CP.Split.Diagram.graph",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step",
+        "Problem16.CP.Split.right_lifts"
+      ]
+    },
+    "CP.Split.two_child_step": {
+      "full": "Problem16.CP.Split.two_child_step",
+      "module": "Problem16.CapoyleasPach",
+      "line": 554,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Occurs",
+        "OrderedGraph",
+        "edgeCount",
+        "CP.Split.Diagram",
+        "CP.Split.activeRow",
+        "CP.Split.leftChild",
+        "CP.Split.left_lifts",
+        "CP.Split.rightChild",
+        "CP.Split.right_lifts",
+        "CP.Split.two_child_count",
+        "CP.Split.Diagram.graph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.two_child_step"
+      ]
+    },
+    "CP.Split.ofGraph": {
+      "full": "Problem16.CP.Split.ofGraph",
+      "module": "Problem16.CapoyleasPach",
+      "line": 567,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "CP.Split.Diagram"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.ofGraph"
+      ]
+    },
+    "CP.Split.graph_roundtrip": {
+      "full": "Problem16.CP.Split.graph_roundtrip",
+      "module": "Problem16.CapoyleasPach",
+      "line": 577,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "OrderedGraph",
+        "forward_iff_edge",
+        "CP.Split.Vertex",
+        "CP.Split.label",
+        "CP.Split.ofGraph",
+        "CP.Split.coordinate_cases",
+        "CP.Split.label_a",
+        "CP.Split.label_b",
+        "CP.Split.label_p",
+        "CP.Split.label_q",
+        "CP.Split.Diagram.graph",
+        "CP.Split.Diagram.rel"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "Problem16.CP.Split.graph_roundtrip"
+      ]
+    },
+    "CP.Split.padWrap": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.padWrap",
+      "module": "Problem16.CapoyleasPach",
+      "line": 590,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.padWrap"
+      ]
+    },
+    "CP.Split.wrap_mono": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_mono",
+      "module": "Problem16.CapoyleasPach",
+      "line": 593,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "OrderedGraph",
+        "edgeCount",
+        "indicator",
+        "sumBelow",
+        "sum_mono",
+        "CP.Split.padWrap"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_mono"
+      ]
+    },
+    "CP.Split.wrap_safe": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_safe",
+      "module": "Problem16.CapoyleasPach",
+      "line": 604,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "CP.Split.lift_deep",
+        "CP.Split.padWrap"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.wrap_safe"
+      ]
+    },
+    "CP.Split.rooted_cut_step": {
+      "full": "Problem16.CP.Split.rooted_cut_step",
+      "module": "Problem16.CapoyleasPach",
+      "line": 616,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "edgeCount",
+        "CP.Split.Diagram",
+        "CP.Split.activeRow",
+        "CP.Split.graph_roundtrip",
+        "CP.Split.ofGraph",
+        "CP.Split.two_child_step",
+        "CP.Split.padWrap",
+        "CP.Split.wrap_mono",
+        "CP.Split.wrap_safe",
+        "CP.Split.Diagram.graph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "Problem16.CP.Split.rooted_cut_step"
+      ]
+    },
+    "CP.Split.root_without_cut": {
+      "full": "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut",
+      "module": "Problem16.CapoyleasPach",
+      "line": 639,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Common",
+        "Forward",
+        "OrderedGraph",
+        "adj_self_false",
+        "commonCount",
+        "edgeCount",
+        "forward_bounds",
+        "forward_of_adj_lt",
+        "indicator",
+        "mergeAdjacent",
+        "merge_edge_count",
+        "CP.count_at_most_three"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split",
+        "_private.Problem16.CapoyleasPach.0.Problem16.CP.Split.root_without_cut"
+      ]
+    },
+    "CP.Split.crossing_bound_by_split": {
+      "full": "Problem16.CP.Split.crossing_bound_by_split",
+      "module": "Problem16.CapoyleasPach",
+      "line": 665,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "edgeCount",
+        "five_vertex_bound",
+        "mergeAdjacent",
+        "pattern_lifts",
+        "CP.Split.rooted_cut_step",
+        "CP.Split.root_without_cut"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CP.Split.crossing_bound_by_split"
+      ]
+    },
+    "pairSum": {
+      "full": "Problem16.pairSum",
+      "module": "Problem16.LongEdgeBound",
+      "line": 8,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.LongBound3",
+        "Problem16.longCount",
+        "Problem16.pairSum"
+      ]
+    },
+    "pairSum_add": {
+      "full": "Problem16.pairSum_add",
+      "module": "Problem16.LongEdgeBound",
+      "line": 11,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "pairSum",
+        "sumBelow",
+        "sum_add"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.short_add_long",
+        "Problem16.pairSum_add"
+      ]
+    },
+    "pairSum_congr": {
+      "full": "Problem16.pairSum_congr",
+      "module": "Problem16.LongEdgeBound",
+      "line": 16,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "pairSum",
+        "sumBelow",
+        "sum_congr"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_longCount",
+        "Problem16.pairSum_congr"
+      ]
+    },
+    "sum_single": {
+      "full": "Problem16.sum_single",
+      "module": "Problem16.LongEdgeBound",
+      "line": 19,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "indicator",
+        "sumBelow"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.short_add_long",
+        "_private.Problem16.LongEdgeBound.0.Problem16.diagonal_count",
+        "Problem16.sum_single"
+      ]
+    },
+    "longCount": {
+      "full": "Problem16.longCount",
+      "module": "Problem16.LongEdgeBound",
+      "line": 29,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "indicator",
+        "pairSum"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.LongBound3",
+        "Problem16.longCount"
+      ]
+    },
+    "diagonal": {
+      "full": "_private.Problem16.LongEdgeBound.0.Problem16.diagonal",
+      "module": "Problem16.LongEdgeBound",
+      "line": 32,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "indicator"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.short_add_long",
+        "_private.Problem16.LongEdgeBound.0.Problem16.diagonal"
+      ]
+    },
+    "diagonal_count": {
+      "full": "_private.Problem16.LongEdgeBound.0.Problem16.diagonal_count",
+      "module": "Problem16.LongEdgeBound",
+      "line": 35,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "forward_bounds",
+        "indicator",
+        "lengthCount",
+        "pairSum",
+        "positions",
+        "positions_size",
+        "sumBelow",
+        "sum_congr",
+        "sum_single",
+        "diagonal"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.short_add_long",
+        "_private.Problem16.LongEdgeBound.0.Problem16.diagonal_count"
+      ]
+    },
+    "short_add_long": {
+      "full": "Problem16.short_add_long",
+      "module": "Problem16.LongEdgeBound",
+      "line": 45,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "edgeCount",
+        "forward_bounds",
+        "indicator",
+        "lengthCount",
+        "longCount",
+        "pairSum",
+        "pairSum_add",
+        "pairSum_congr",
+        "shortCount",
+        "diagonal",
+        "diagonal_count"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.short_add_long"
+      ]
+    },
+    "fillShort": {
+      "full": "Problem16.fillShort",
+      "module": "Problem16.LongEdgeBound",
+      "line": 67,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "OrderedGraph",
+        "Edge.IsShort"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fillShort"
+      ]
+    },
+    "forward_fill": {
+      "full": "Problem16.forward_fill",
+      "module": "Problem16.LongEdgeBound",
+      "line": 69,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "OrderedGraph",
+        "fillShort",
+        "Edge.IsShort"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_lengthCount",
+        "Problem16.forward_fill"
+      ]
+    },
+    "fill_preserves_no_M5": {
+      "full": "Problem16.fill_preserves_no_M5",
+      "module": "Problem16.LongEdgeBound",
+      "line": 82,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "Occurs",
+        "OrderedGraph",
+        "fillShort",
+        "forward_fill",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_preserves_no_M5"
+      ]
+    },
+    "fill_longCount": {
+      "full": "Problem16.fill_longCount",
+      "module": "Problem16.LongEdgeBound",
+      "line": 89,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "fillShort",
+        "forward_fill",
+        "indicator",
+        "longCount",
+        "pairSum_congr"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_longCount"
+      ]
+    },
+    "fill_lengthCount": {
+      "full": "Problem16.fill_lengthCount",
+      "module": "Problem16.LongEdgeBound",
+      "line": 100,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "OrderedGraph",
+        "fillShort",
+        "forward_bounds",
+        "forward_fill",
+        "indicator",
+        "lengthCount",
+        "positions",
+        "positions_size",
+        "sumBelow",
+        "sum_congr",
+        "sum_threshold"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach",
+        "Problem16.fill_lengthCount"
+      ]
+    },
+    "CapoyleasPach3": {
+      "full": "Problem16.CapoyleasPach3",
+      "module": "Problem16.LongEdgeBound",
+      "line": 121,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Occurs",
+        "OrderedGraph",
+        "edgeCount"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3",
+        "Problem16.CapoyleasPach3"
+      ]
+    },
+    "LongBound3": {
+      "full": "Problem16.LongBound3",
+      "module": "Problem16.LongEdgeBound",
+      "line": 124,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Occurs",
+        "OrderedGraph",
+        "longCount"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.LongBound3"
+      ]
+    },
+    "longBound_of_capoyleasPach": {
+      "full": "Problem16.longBound_of_capoyleasPach",
+      "module": "Problem16.LongEdgeBound",
+      "line": 127,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CapoyleasPach3",
+        "LongBound3",
+        "Occurs",
+        "OrderedGraph",
+        "edgeCount",
+        "fillShort",
+        "fill_lengthCount",
+        "fill_longCount",
+        "fill_preserves_no_M5",
+        "lengthCount",
+        "longCount",
+        "shortCount",
+        "short_add_long"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.longBound_of_capoyleasPach"
+      ]
+    },
+    "six_long_bound": {
+      "full": "Problem16.six_long_bound",
+      "module": "Problem16.LongEdgeBound",
+      "line": 136,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "sum_mono",
+        "OrderedGraph",
+        "Occurs",
+        "longCount",
+        "Forward",
+        "Pattern",
+        "Pattern.shape",
+        "increasingSix"
+      ]
+    },
+    "capoyleasPach3": {
+      "full": "Problem16.capoyleasPach3",
+      "module": "Problem16.LongEdgeBound",
+      "line": 164,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "CapoyleasPach3",
+        "Occurs",
+        "OrderedGraph",
+        "CP.Split.crossing_bound_by_split"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3",
+        "Problem16.capoyleasPach3"
+      ]
+    },
+    "longBound3": {
+      "full": "Problem16.longBound3",
+      "module": "Problem16.LongEdgeBound",
+      "line": 167,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "LongBound3",
+        "capoyleasPach3",
+        "longBound_of_capoyleasPach"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.longBound3"
+      ]
+    },
+    "lowerGraph": {
+      "full": "Problem16.lowerGraph",
+      "module": "Problem16.LowerBound",
+      "line": 6,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "OrderedGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lowerGraph"
+      ]
+    },
+    "lower_forward": {
+      "full": "Problem16.lower_forward",
+      "module": "Problem16.LowerBound",
+      "line": 8,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Edge",
+        "Forward",
+        "lowerGraph"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.lower_avoids_weak",
+        "Problem16.lower_forward"
+      ]
+    },
+    "lower_avoids_weak": {
+      "full": "Problem16.lower_avoids_weak",
+      "module": "Problem16.LowerBound",
+      "line": 16,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidWeak",
+        "Forward",
+        "Realizes",
+        "WeakShape",
+        "lowerGraph",
+        "lower_forward",
+        "weakShape_iff_patterns",
+        "Pattern.shape"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.lower_avoids_weak"
+      ]
+    },
+    "lower_avoids_strong": {
+      "full": "Problem16.lower_avoids_strong",
+      "module": "Problem16.LowerBound",
+      "line": 22,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "avoidWeak_implies_avoidStrong",
+        "lowerGraph",
+        "lower_avoids_weak"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_avoids_strong"
+      ]
+    },
+    "initial_clique_count": {
+      "full": "_private.Problem16.LowerBound.0.Problem16.initial_clique_count",
+      "module": "Problem16.LowerBound",
+      "line": 25,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Forward",
+        "indicator",
+        "lowerGraph",
+        "matrixCount",
+        "sumBelow",
+        "sum_congr"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count",
+        "_private.Problem16.LowerBound.0.Problem16.initial_clique_count"
+      ]
+    },
+    "lower_edge_count": {
+      "full": "Problem16.lower_edge_count",
+      "module": "Problem16.LowerBound",
+      "line": 36,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "Forward",
+        "edgeCount",
+        "indicator",
+        "lowerGraph",
+        "matrixCount",
+        "matrix_append",
+        "sumBelow",
+        "sum_congr",
+        "sum_threshold",
+        "initial_clique_count"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.lower_edge_count"
+      ]
+    },
+    "lower_witness": {
+      "full": "Problem16.lower_witness",
+      "module": "Problem16.LowerBound",
+      "line": 60,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "lower_avoids_weak",
+        "lower_avoids_strong",
+        "lower_edge_count",
+        "OrderedGraph",
+        "AvoidWeak",
+        "AvoidStrong",
+        "edgeCount",
+        "lowerGraph"
+      ]
+    },
+    "caseA_upper": {
+      "full": "Problem16.caseA_upper",
+      "module": "Problem16.MainTheorem",
+      "line": 6,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "LongBound3",
+        "Occurs",
+        "OrderedGraph",
+        "avoidStrong_iff",
+        "edgeCount",
+        "longCount",
+        "shortCount",
+        "short_add_long"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+        "Problem16.caseA_upper"
+      ]
+    },
+    "upper_induction": {
+      "full": "_private.Problem16.MainTheorem.0.Problem16.upper_induction",
+      "module": "Problem16.MainTheorem",
+      "line": 15,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "Adj",
+        "AvoidStrong",
+        "LongBound3",
+        "OrderedGraph",
+        "caseA_upper",
+        "commonCount",
+        "edgeCount",
+        "five_vertex_bound",
+        "lengthCount",
+        "mergeAdjacent",
+        "merge_loss_le_two",
+        "selected_merge_no_internal",
+        "shortCount",
+        "strong_short_bounds"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound",
+        "_private.Problem16.MainTheorem.0.Problem16.upper_induction"
+      ]
+    },
+    "strong_upper_of_longBound": {
+      "full": "Problem16.strong_upper_of_longBound",
+      "module": "Problem16.MainTheorem",
+      "line": 36,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "LongBound3",
+        "OrderedGraph",
+        "edgeCount",
+        "merge_preserves_strong",
+        "upper_induction"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound",
+        "Problem16.strong_upper_of_longBound"
+      ]
+    },
+    "weak_upper_of_longBound": {
+      "full": "Problem16.weak_upper_of_longBound",
+      "module": "Problem16.MainTheorem",
+      "line": 41,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidWeak",
+        "LongBound3",
+        "OrderedGraph",
+        "avoidWeak_implies_avoidStrong",
+        "edgeCount",
+        "merge_preserves_weak",
+        "upper_induction"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound",
+        "Problem16.weak_upper_of_longBound"
+      ]
+    },
+    "IsMaximumSize": {
+      "full": "Problem16.IsMaximumSize",
+      "module": "Problem16.MainTheorem",
+      "line": 47,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "OrderedGraph",
+        "edgeCount"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.IsMaximumSize"
+      ]
+    },
+    "strong_maximum_of_longBound": {
+      "full": "Problem16.strong_maximum_of_longBound",
+      "module": "Problem16.MainTheorem",
+      "line": 50,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "IsMaximumSize",
+        "LongBound3",
+        "OrderedGraph",
+        "edgeCount",
+        "lowerGraph",
+        "lower_avoids_strong",
+        "lower_edge_count",
+        "strong_upper_of_longBound"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.strong_maximum_of_longBound"
+      ]
+    },
+    "weak_maximum_of_longBound": {
+      "full": "Problem16.weak_maximum_of_longBound",
+      "module": "Problem16.MainTheorem",
+      "line": 55,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidWeak",
+        "IsMaximumSize",
+        "LongBound3",
+        "OrderedGraph",
+        "edgeCount",
+        "lowerGraph",
+        "lower_avoids_weak",
+        "lower_edge_count",
+        "weak_upper_of_longBound"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach",
+        "Problem16.weak_maximum_of_longBound"
+      ]
+    },
+    "maxima_of_capoyleasPach": {
+      "full": "Problem16.maxima_of_capoyleasPach",
+      "module": "Problem16.MainTheorem",
+      "line": 61,
+      "in_closure": true,
+      "map_in_closure": true,
+      "map_deps": [
+        "AvoidStrong",
+        "AvoidWeak",
+        "IsMaximumSize",
+        "longBound3",
+        "strong_maximum_of_longBound",
+        "weak_maximum_of_longBound"
+      ],
+      "shortest_path_from_root": [
+        "Problem16.maxima_of_capoyleasPach"
+      ]
+    },
+    "six_maxima": {
+      "full": "Problem16.six_maxima",
+      "module": "Problem16.MainTheorem",
+      "line": 67,
+      "in_closure": false,
+      "map_in_closure": false,
+      "map_deps": [
+        "six_long_bound",
+        "avoidStrong_iff",
+        "short_add_long",
+        "strong_short_bounds",
+        "selected_merge_no_internal",
+        "merge_loss_le_two",
+        "five_vertex_bound",
+        "lower_witness"
+      ]
+    }
+  }
+}

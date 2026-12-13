@@ -1,0 +1,37 @@
+\section{Formal statement and proof dependencies}\label{sec:7}
+
+\subsection{From an ordered graph to a maximum}\label{sec:7.1}
+
+An {\ttfamily Edge n} contains two elements of {\ttfamily Fin n} and a proof that the first is smaller. Thus each unordered pair has one possible representation. An {\ttfamily OrderedGraph n} is a predicate on these edges. Subtracting one from each paper coordinate identifies $[n]$ with {\ttfamily Fin n}, preserves the order, and preserves the difference of two coordinates. The sum defining {\ttfamily edgeCount} counts each present forward edge once.
+
+In {\ttfamily Matching3} the three edges are oriented left to right and sorted by their left endpoints. The strict inequalities enforce six distinct endpoints. {\ttfamily Realizes} requires only the three selected edges in the host. {\ttfamily WeakShape} excludes the three possible nestings; {\ttfamily StrongShape} additionally assigns a label to each edge, with equality of labels equivalent to crossing. The equivalences {\ttfamily weakShape\_\allowbreak{}iff\_\allowbreak{}patterns} and {\ttfamily strongShape\_\allowbreak{}iff\_\allowbreak{}patterns} identify these predicates with the rows of Lemma~\ref{stmt:2.1}. Taking avoidance reverses the inclusion of shape classes.
+
+The following type ascription gives the public interface.
+
+\begin{alltt}\small
+import Problem16
+open Problem16
+#check (@maxima_of_capoyleasPach :
+  \(\forall\) \{n : Nat\}, 6 \(\le\) n \(\to\)
+    IsMaximumSize (AvoidStrong (n := n)) (2 * n) \(\land\)
+    IsMaximumSize (AvoidWeak (n := n)) (2 * n))
+\end{alltt}
+
+For a graph predicate $P$, {\ttfamily IsMaximumSize P m} pairs the existence of a graph in $P$ with exactly $m$ edges with the assertion that every graph in $P$ has at most $m$ edges. If {\ttfamily h := maxima\_\allowbreak{}of\_\allowbreak{}capoyleasPach hn}, then {\ttfamily h.\allowbreak{}1.\allowbreak{}1} and {\ttfamily h.\allowbreak{}1.\allowbreak{}2} give strong attainment and the strong upper bound. The two projections of {\ttfamily h.\allowbreak{}2} give the corresponding weak results. Both witnesses come from {\ttfamily lowerGraph}. Definition and theorem body (\path{lean/Problem16/Problem16/MainTheorem.lean})
+
+\subsection{The two inductions}\label{sec:7.2}
+
+\begin{longtable}{@{}p{0.43\linewidth}@{\hspace{0.035\linewidth}}p{0.53\linewidth}@{}}\toprule
+\textbf{Mathematical step and released declarations} & \textbf{Role in the proof}\\\midrule\endhead
+\raggedright\textbf{Recover the gap (\S{}3)}\par\smallskip{\small {\ttfamily four\_\allowbreak{}units\_\allowbreak{}pair\_\allowbreak{}up}, {\ttfamily four\_\allowbreak{}run\_\allowbreak{}two\_\allowbreak{}step\_\allowbreak{}le\_\allowbreak{}three}, {\ttfamily gap\_\allowbreak{}of\_\allowbreak{}many\_\allowbreak{}short}} & \raggedright Pair the four unit starts, rule out a four-edge run, then produce a {\ttfamily MergeGap} containing the exterior witnesses. The full argument for Lemma~\ref{stmt:3.2} spans several declarations.\tabularnewline[5pt]
+\raggedright\textbf{Merge (\S{}4)}\par\smallskip{\small {\ttfamily merge\_\allowbreak{}local\_\allowbreak{}strong}, {\ttfamily pattern\_\allowbreak{}lifts}, {\ttfamily merge\_\allowbreak{}edge\_\allowbreak{}count}} & \raggedright Exclude the internal edge and bound common neighbors. Lift a pattern through the quotient. Count exactly the edges lost, including a possible internal edge for a general merge.\tabularnewline[5pt]
+\raggedright\textbf{Split at a chord (\S{}5)}\par\smallskip{\small {\ttfamily CP.\allowbreak{}rank\_\allowbreak{}layer\_\allowbreak{}count}, {\ttfamily CP.\allowbreak{}Split.\allowbreak{}two\_\allowbreak{}child\_\allowbreak{}count}, {\ttfamily left\_\allowbreak{}lifts} and {\ttfamily right\_\allowbreak{}lifts} in {\ttfamily CP.\allowbreak{}Split}} & \raggedright Count the nonempty crossing layer and lift occurrences from each child. The count supplies the gain of six required by the two induction hypotheses.\tabularnewline[5pt]
+\raggedright\textbf{Pass to long edges (\S{}5)}\par\smallskip{\small {\ttfamily CP.\allowbreak{}Split.\allowbreak{}crossing\_\allowbreak{}bound\_\allowbreak{}by\_\allowbreak{}split}, {\ttfamily capoyleasPach3}, {\ttfamily longBound3}} & \raggedright The internal total-edge bound starts at $n=5$. The downstream crossing and long-edge interfaces are used at $n\ge6$; filling the linear short edges preserves avoidance of $M_5$.\tabularnewline[5pt]
+\raggedright\textbf{Assemble the maxima (\S{}6)}\par\smallskip{\small {\ttfamily upper\_\allowbreak{}induction} (private), {\ttfamily strong\_\allowbreak{}upper\_\allowbreak{}of\_\allowbreak{}longBound}, {\ttfamily weak\_\allowbreak{}upper\_\allowbreak{}of\_\allowbreak{}longBound}, {\ttfamily maxima\_\allowbreak{}of\_\allowbreak{}capoyleasPach}} & \raggedright The shared induction starts with {\ttfamily five\_\allowbreak{}vertex\_\allowbreak{}bound}. Each instance supplies its merge-closure proof. At the public entry point the proved {\ttfamily longBound3} discharges the long-edge premise.\tabularnewline[5pt]
+\bottomrule\end{longtable}
+
+{\raggedright The released lemma {\ttfamily merge\_\allowbreak{}local\_\allowbreak{}strong} assumes {\ttfamily AvoidStrong G}, which excludes $M_1,M_2,M_3,M_5$. This suffices for the eight-short-edge branch of the public theorem. Lemma~\ref{stmt:4.1} in the paper allows $M_5$. The independent audit declaration {\ttfamily Phase8.\allowbreak{}paper41} imports the release, takes a {\ttfamily MergeGap G} and the three explicit exclusions of $M_1,M_2,M_3$, and proves the same local conclusion. Its proof builds the three forbidden occurrences directly. This certificate establishes the paper's weaker hypothesis for every graph and lies outside the dependency closure of the released theorem. The separate six-vertex theorem {\ttfamily six\_\allowbreak{}maxima} and the alternative crossing bound {\ttfamily CP.\allowbreak{}crossing\_\allowbreak{}bound} also lie outside that closure. Independent certificate (\path{verification/audit/Phase8Checks.lean}) \textperiodcentered{} Declaration map (\path{supplementary/THEOREM_MAP.md})\par}
+
+\subsection{Reproducibility}\label{sec:7.3}
+
+The development uses Lean 4.19.0 and its bundled libraries. \href{https://github.com/leanprover/lean4/releases/tag/v4.19.0}{Lean 4.19.0 release} The archived cold build compiled nine project modules. A separate import checked the type above, its four projections and the six-vertex specialization. Thirty assertions tested both shape predicates on all fifteen perfect matchings of six points. A kernel replay starting with no constants at trust level zero checked the 2,331 declarations reachable from the final theorem. The recorded axioms are {\ttfamily propext}, {\ttfamily Classical.\allowbreak{}choice} and {\ttfamily Quot.\allowbreak{}sound}. The replay concerns the Lean statement; the coordinate interpretation and the pattern equivalences above explain its relation to the ordered-graph theorem. The accompanying reproduction guide distinguishes the archived build and replay from the file-integrity check on the present distribution. Reproduction guide and logs (\path{README.md})

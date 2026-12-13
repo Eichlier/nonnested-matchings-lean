@@ -1,0 +1,26 @@
+\section{Merging two consecutive vertices}\label{sec:4}
+
+\begin{lemma}[two exterior witnesses]\label{stmt:4.1}
+Suppose that $G$ avoids $M_1,M_2,M_3$. Let $(\ell,p)$ and $(q,r)$ be edges with $\ell<p<p+2<q<r$, and put $u=p+1$ and $v=p+2$. Then $uv$ is absent and $u,v$ have at most two common neighbors.
+\end{lemma}
+
+\begin{proof} An edge $xy$ with $p<x<y<q$ would form $M_1$ with $\ell p$ and $qr$. Thus the open interval $(p,q)$ is independent. Both $u$ and $v$ lie in this interval, so $uv$ is absent and every common neighbor belongs to $[1,p]\cup[q,n]$.
+
+Suppose two common neighbors $x<y$ lie in $[1,p]$. The edges $xu,yv,qr$ have endpoint order $x<y<u<v<q<r$, giving $M_3$. If two common neighbors $x<y$ lie in $[q,n]$, then $\ell p,ux,vy$ have endpoint order $\ell<p<u<v<x<y$, giving $M_2$. These orders remain strict when $y=p$ in the first case or $x=q$ in the second. Each side therefore contributes at most one common neighbor. \end{proof}
+
+\begin{lemma}[merging consecutive vertices]\label{stmt:4.2}
+Let $u,v=u+1$ be consecutive vertices of an ordered graph $G$ on $[n]$. The quotient map $\pi:[n]\to[n-1]$ has $\pi(x)=x$ for $x\le u$ and $\pi(x)=x-1$ for $x>u$. Form $H$ from the images of the edges of $G$, discarding loops and counting each remaining pair once. Every occurrence of any $M_i$ in $H$ lifts to an occurrence of the same pattern in $G$. Moreover,
+\[
+e(G)-e(H)=|N_G(u)\cap N_G(v)|+\mathbf 1_{\{uv\in E(G)\}}.
+\]
+\end{lemma}
+
+\begin{proof} Let six distinct vertices of $H$ support an occurrence of $M_i$. Choose a preimage edge in $G$ for each of its three edges. Each of the six fibers supplies precisely one endpoint of these chosen edges, since each vertex of the occurrence belongs to just one edge. In particular, at most one choice involves the fiber $\{u,v\}$. If $s<t$ in $[n-1]$, every element of $\pi^{-1}(s)$ precedes every element of $\pi^{-1}(t)$. The chosen endpoints therefore retain the strict order of all six endpoints and realize $M_i$. This applies to all five patterns, including $M_4$.
+
+Every edge with both ends outside $\{u,v\}$ survives once. For an outside vertex $x$, the number of incident edges from $x$ to $\{u,v\}$ changes from zero, one or two to zero, one or one, respectively. Thus each common neighbor contributes one lost edge. The edge $uv$, if present, becomes a loop and contributes the remaining term. \end{proof}
+
+\begin{corollary}[the eight-short-edge step]\label{stmt:4.3}
+If $G$ avoids the strong patterns and $S=8$, it has an ordered quotient $H$ on $n-1$ vertices in the same avoidance class with $e(G)\le e(H)+2$. If $G$ avoids the weak patterns, then $H$ does also.
+\end{corollary}
+
+\begin{proof} Take the two middle vertices $p,q$ supplied by Lemma~\ref{stmt:3.2}. Their separation $q-p\ge3$ gives $p-1<p<p+2<q<q+1$, and $(p-1,p),(q,q+1)$ are present. Lemma~\ref{stmt:4.1} applies with these exterior edges. Merge $p+1$ and $p+2$. The internal-edge term in Lemma~\ref{stmt:4.2} vanishes and at most two common neighbors contribute to the loss. Any forbidden pattern in the quotient would lift to $G$. The same choice works at $q=p+3$, where the two merged vertices exhaust the open interval, and at larger separations. \end{proof}
