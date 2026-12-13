@@ -1,8 +1,11 @@
 {
   "cff-version": "1.2.0",
-  "message": "Please cite this work under the name Qingkang Geng. Include the specific release identifier when available.",
+  "message": "Please cite this work under the name Qingkang Geng. Use the version DOI below for the archived software and accompanying paper.",
   "title": "A Vertex-Merging Proof of the Non-Nested Three-Matching Bound in Lean 4",
   "type": "software",
+  "doi": "10.5281/zenodo.25146202",
+  "date-released": "2026-12-13",
+  "commit": "b8fad88866ed1a1d9e82f6660972177e5a80a6b6",
   "authors": [
     {
       "family-names": "Geng",
