@@ -31,3 +31,7 @@ python -B verification/finite/global/check_controls.py rerun/global/results.json
 ```
 
 [Local counts](finite/local/result.json) · [Boundary counts](finite/local/boundary_result.json) · [Global counts](finite/global/results.json) · [Control results](finite/global/controls.json) · [Formal replay log](audit/logs/replay.log)
+
+## Reading the historical logs
+
+The [initial failure](audit/as_found.log) records an extra ZIP in the original working directory. The [clean check](audit/clean_verify.log) passed with exactly the expected files. To reproduce the check, keep all downloads and generated files outside `lean/` and follow the [current instructions](../lean/REPRODUCIBILITY.md).

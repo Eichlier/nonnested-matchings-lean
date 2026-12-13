@@ -1,8 +1,8 @@
-# 第 16 题 · 非嵌套三匹配的极值
+# Non-nested three-matchings in Lean 4
 
-对每个整数 **n ≥ 6**，在顶点集为 [n] 的有序简单图中，避免普通（弱）非嵌套三匹配的最大边数 W₃(n)，以及避免强非嵌套三匹配的最大边数 T₃(n)，都等于 **2n**。两种最大值各有一张达到 2n 条边的图，以及适用于每张合格图的上界。
+For every integer **n >= 6**, the maximum number of edges of an ordered simple graph on [n] avoiding a non-nested three-matching is **2n** for both the strong and ordinary (weak) patterns. Each maximum combines an extremal example with a universal upper bound.
 
-在已构建的工程中 `import Problem16` 即可使用 `Problem16.maxima_of_capoyleasPach`。下列命令同时检查顶点数条件、两个极值及其顺序。
+After building the project, use this type check to confirm the hypothesis and the order of the two conclusions.
 
 ```lean
 import Problem16
@@ -15,28 +15,29 @@ open Problem16
 #print axioms Problem16.maxima_of_capoyleasPach
 ```
 
-## 复现入口
+## Reproduce the result
 
-从本目录运行。第一条命令核验发布文件及其与受审源码的一致性。第二条在新的临时目录内构建并运行全部 Lean 检查。将参数换成官方 Lean 4.19.0 的实际解压目录。首次安装、逐条 Lake 命令及预期输出见[复现说明](REPRODUCIBILITY.md)。
+Run these commands in `lean/` using Python 3.9 or later. The first checks the distribution without Lean. The second builds a fresh copy and runs all formal checks. Substitute the path to your extracted Lean 4.19.0 installation.
 
 ```powershell
 python -B .\reproduce.py --verify-only
 python -B .\reproduce.py --toolchain 'C:\tools\lean-4.19.0-windows'
 ```
 
-工程锁定 `leanprover/lean4:v4.19.0`，使用同版发行包的 Init、Std 和 Lake。外部 Lake 包数为 **0**，取得工具链后可离线完成全部发布检查。第五阶段另做过 Mathlib 联合构建，其结果保存在历史审计包中。
+The project uses Init, Std and Lake from the pinned toolchain and has no external Lake dependencies. Once you have the toolchain you can run the checks offline. See the [reproduction guide](REPRODUCIBILITY.md) for installation, individual commands and expected output.
 
-## 独立审查入口
+## Inspect the proof
 
-| 要核对的事项 | 文件 |
+| Question | Evidence |
 |---|---|
-| 论文定理 1、原猜想的三匹配情形、书面证明各步及对应行号 | [论文与 Lean 声明索引](THEOREM_INDEX.md) |
-| 主定理的数学前提、最大值的定义及证明体 | [MainTheorem.lean，第 47–64 行](Problem16/Problem16/MainTheorem.lean#L47) |
-| 版本、从零构建、公理审计、空内核重放及哈希复核 | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) |
-| 9 个 Lean 源文件及 3 个配置文件的逐文件 SHA-256 | [源码哈希清单](SOURCE_SHA256SUMS) |
-| 文档、源码、检查程序、日志及证据文件的完整性 | [发布哈希清单](SHA256SUMS) |
-| 第五阶段复现文件摘录、第六阶段双方定义与定理的对读 | [第五阶段审计 ZIP](evidence/phase5-audit.zip) · [第六阶段对照报告](evidence/phase6/LEAN_COMPARISON.md) |
+| How do the paper and Lean statements correspond? | [English declaration map](../supplementary/THEOREM_MAP.md) and [original index in Chinese](THEOREM_INDEX.md) |
+| What exactly is maximized? | [Definitions and final theorem](Problem16/Problem16/MainTheorem.lean#L47) |
+| How are the two matching predicates tested? | [Thirty checks on fifteen perfect matchings of six vertices](checks/MatchingCases.lean) |
+| Which files are covered by the checksums? | [Nine Lean sources and three configuration files](SOURCE_SHA256SUMS) and [full distribution](SHA256SUMS) |
+| Which earlier materials are available? | [18-file audit extract](evidence/phase5-audit.zip), [comparison](evidence/phase6/LEAN_COMPARISON.md), [proof notes](evidence/INDEPENDENT_PROOF.md) and [scope notes](evidence/phase6/FORMALIZATION_GAPS.md) |
 
-**本次发布验证（2026-12-03）**　在无已有 `.lake` 的副本中构建了全部 9 个模块。入口检查验证了强版和弱版各自的见证、上界，以及 n = 6 时的值 12。主定理依赖闭包中的 2,331 项声明已从零信任的空内核环境重放，公理集合恰为 `propext`、`Classical.choice`、`Quot.sound`。本次生成的逐声明表和闭包表均与第五阶段逐字节一致。[构建日志](logs/build.log) · [入口及公理输出](logs/theorem.log) · [内核审计](logs/axioms.log) · [空内核重放](logs/replay.log)
+## Recorded verification on 3 December 2026
 
-独立审查时可先读索引中“有序图”和“强弱模式”两行，再核对极值的量词。内核检查确认证明项具有声明的 Lean 类型。从论文用语到这些类型的对应依据是保序标号、匹配出现的定义和两份既有审计。15 种六点匹配的 30 个断言提供可复跑的定义核对。发布范围为 k = 3、n ≥ 6。[书面证明](evidence/INDEPENDENT_PROOF.md) · [定义检查](checks/MatchingCases.lean) · [第六阶段范围说明](evidence/phase6/FORMALIZATION_GAPS.md)
+The [clean build](logs/build.log) compiled nine modules. The [entry check](logs/theorem.log) verified the four projections and the value 12 at n = 6. The [audit](logs/axioms.log) found exactly `propext`, `Classical.choice` and `Quot.sound` in the dependency closure of the main theorem. The [empty-kernel replay](logs/replay.log) checked all 2,331 reachable declarations. Both audit tables matched the earlier run byte for byte.
+
+The kernel checks the formal statement. To assess its mathematical interpretation, compare the ordered labels, occurrence predicates and quantifiers with the [paper](../paper/main.pdf). The six-vertex examples check definitions on a finite set. The theorem covers k = 3 and all n >= 6.
