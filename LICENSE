@@ -1,0 +1,22 @@
+Copyright (c) 2026 Qingkang Geng
+
+The license depends on the material.
+
+MIT (LICENSES/MIT.txt)
+  Original Lean and Python source code throughout the repository,
+  including build and verification scripts, code examples and copies
+  of that code in the audit extract.
+
+CC BY 4.0 (LICENSES/CC-BY-4.0.txt)
+  The original paper (PDF and LaTeX) and original written documentation,
+  including proof notes, the declaration map and AI disclosure.
+  https://creativecommons.org/licenses/by/4.0/
+
+For attribution, credit Qingkang Geng, identify the work and link to
+https://github.com/Eichlier/nonnested-matchings-lean and the applicable
+license. Indicate changes to adapted CC BY material. Keep the copyright
+and permission notices for MIT code as required by the MIT license.
+
+These grants cover the author's rights in the specified materials.
+Third-party material retains its own terms. No additional rights are
+claimed over mathematical facts, bibliographic facts or raw output.

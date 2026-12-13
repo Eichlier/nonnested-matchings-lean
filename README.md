@@ -48,3 +48,7 @@ The public declaration `Problem16.maxima_of_capoyleasPach` is available through 
 Cite the work under Qingkang Geng. [Citation metadata](CITATION.cff)
 
 The paper and all Lean sources match the signed manuscript package. The GitHub edition omits machine-specific paths and command lines from logs. The earlier audit ZIP contains the 18 files used for verification, copied verbatim from the original archive. Its digest and the distribution manifest reflect this selection. Historical provenance logs describe the full local archive. [Reproduction and provenance](lean/REPRODUCIBILITY.md)
+
+## Licenses
+
+Copyright (c) 2026 Qingkang Geng. The original Lean and Python code is licensed under the [MIT License](LICENSES/MIT.txt). The paper (PDF and LaTeX) and original written documentation are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Third-party material retains its own terms. See [LICENSE](LICENSE) for scope and attribution.
